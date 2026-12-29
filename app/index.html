@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-Xte8SwQpzaEBz/GvHa2dLSwsK9gcHGaPNFZ+Xi3FoXc=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-EFjlnP2RageuFE2bPEA2VslV+QXlTLfeeABw0KI1F/4=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-4A6pyGSueRahcFpZv/FSALR2yApzHZBS3oWJNpeXB94=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-UDeXHqrhPUovYoEPVkZCOBXTxwbuCIQDDMtqbbunZrg=' 'sha256-hdrr/WWV3K5rlYRQVqxHFrhk7aYYjqwF9cKMT653L6w=' 'sha256-4hGTWcvJEqv7s+sfLPPyhQ/7LY0OkhyPe7jFJfwEax0=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-fhql3l2qB4laJrUFvDFc3DHx61OZ4QgtqiV550KcWFE=' 'sha256-1BJySOzaxg251+0j6HTGkEPrdu+PnkydrHnA9BdZBoA=' 'sha256-EhGyYQborymPv7KsybvMzxAuI7Y4Z2W7ZowGmMQSNSo=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-oS4gwNDHKMYGnu49Ql9GxOfWwojb63KMh9BZNsDkwvU=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-EFjlnP2RageuFE2bPEA2VslV+QXlTLfeeABw0KI1F/4=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-4A6pyGSueRahcFpZv/FSALR2yApzHZBS3oWJNpeXB94=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-UDeXHqrhPUovYoEPVkZCOBXTxwbuCIQDDMtqbbunZrg=' 'sha256-hdrr/WWV3K5rlYRQVqxHFrhk7aYYjqwF9cKMT653L6w=' 'sha256-suNjrIKImUs+LN3tZ4H9LFbwgxei8dKVKx8x2Sw5TR8=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-iCkgrz8Yv3IGrJNJQ9zljAUjkW2c0/XEhwJ0oEDk/fI=' 'sha256-UIqo6LIpq0MLkrVPyLru0YNZwgyJaWEWZi7ruz6Ers8=' 'sha256-/EQtpj/rAFHF6c94TJzA+S/JcbSttQ+eDdZyKneOeGY=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#073F43">
   <meta name="description" content="تسجيل الدخول إلى مُيَسِّر لطالبي التمويل والمموّلين وممثلي الجهات، وتقديم الطلبات ومتابعتها.">
@@ -114,7 +114,7 @@ button[aria-busy="true"]::after { content:""; width:1em; height:1em; border:2px 
 .g-plan li{display:flex;align-items:flex-start;gap:8px;margin:7px 0}
 .g-plan li svg{width:16px;height:16px;flex:none;margin-top:4px;color:var(--champagne)}
 
-.g-plan .button{margin-top:10px;white-space:normal;padding-inline:10px}
+.g-plan .button{margin-top:var(--action-gap);white-space:normal;padding-inline:10px}
 .g-plan .button.primary{background:white;color:var(--petrol)}
 .g-plan .button.soft{background:#ffffff1a;color:#fff}
 .g-plan.chosen{outline:3px solid var(--champagne);outline-offset:3px}
@@ -178,7 +178,7 @@ button[aria-busy="true"]::after { content:""; width:1em; height:1em; border:2px 
  .g-plans,.g-tiles{grid-template-columns:1fr}.g-plan{padding:22px}.g-head h2{font-size:21px}.g-public{padding-inline:19px}
  .g-hero .welcome-copy h1{font-size:40px}.g-hero .welcome-copy p{font-size:15px}
  .g-locator-body{padding:17px 20px;gap:11px}.g-locator-top strong{font-size:22px}.g-locator-top{padding:18px 21px}
- .g-tiles,.g-summary{gap:9px}.g-tiles button{padding:14px}
+ .g-tiles,.g-summary{gap:var(--card-gap)}.g-tiles button{padding:14px}
  .g-summary>div{font-size:12px;padding:11px}.g-summary b{font-size:21px}
  .g-banner{padding:19px}.g-banner h2,.g-banner strong{font-size:19px}
  
@@ -625,7 +625,7 @@ body:has(.g-hero){background:var(--ivory)}
  .app-shell .workspace :is(button,a,input,select,textarea){scroll-margin-block:10px}
 }
 /* 6.0 • Follow-up centre */
-.g6-home{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.g6-home{display:flex;flex-wrap:wrap;gap:var(--action-gap);align-items:center}
 .g6-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%}
 .g6-chip{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px;padding:15px 13px;border:1px solid #bedcd5;border-radius:15px;background:linear-gradient(110deg,#f2fbf8,#fffdf7);text-decoration:none;color:#073f43;font-size:13px;font-weight:700;cursor:pointer;transition:transform .18s,border-color .18s}
 .g6-chip:hover,.g6-chip:focus-visible{transform:translateY(-2px);border-color:#a18445}
@@ -639,7 +639,7 @@ body:has(.g-hero){background:var(--ivory)}
 .g6-progress progress::-webkit-progress-bar{background:#256166;border-radius:7px}.g6-progress progress::-webkit-progress-value{background:#ebcf98;border-radius:7px}
 .mx .mx-card .mx-facts{grid-template-columns:1fr}.mx .mx-form label input[type=date]{max-width:100%;min-width:0;appearance:none;min-height:46px}
 @media(max-width:1100px){.g6-chips{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.g6-chip{grid-template-columns:1fr auto;gap:5px;padding:12px 10px;font-size:12px}.g6-chip svg{display:none}.g6-chip bdi{font-size:15px}.g6-chips{gap:7px}.g6-list{padding:6px 16px}.g6-home .button{padding:6px 9px;max-width:100%;white-space:normal}.g6-list>div{padding:14px 0}}
+@media(max-width:520px){.g6-chip{grid-template-columns:1fr auto;gap:5px;padding:12px 10px;font-size:12px}.g6-chip svg{display:none}.g6-chip bdi{font-size:15px}.g6-chips{gap:var(--action-gap)}.g6-list{padding:6px 16px}.g6-home .button{padding:6px 9px;max-width:100%;white-space:normal}.g6-list>div{padding:14px 0}}
 @media(prefers-reduced-motion:reduce){.g6-chip{transition:none}.g6-chip:hover{transform:none}}
 
 /* Member market */
@@ -714,15 +714,14 @@ body:has(.g-hero){background:var(--ivory)}
 .bm-app-plan b{font-size:19px}
 .bm-price{font:inherit;font-weight:600;text-align:start;color:#073f43;align-content:start;cursor:pointer;flex:1;transition:transform .22s,box-shadow .22s;appearance:none;border:1px solid #cfdedb}
 .bm-price>strong{font-size:24px}
-.bm-price>span:first-child{font-size:13px}
 .bm-price .bm-ticks{font-size:14px;gap:8px}
 .bm-ticks svg{width:16px;height:16px}
 .bm-price .no{opacity:.6;text-decoration:line-through}
-.bm-price .bm-use{border-radius:11px;padding:11px;text-align:center;background:#f3e1bd;color:#073f43}
+
 .bm-price:hover,.bm-price:focus-visible{box-shadow:0 15px 25px #073f4318;border-color:#bc9456}
 .bm-price.selected{background:linear-gradient(130deg,#073f43,#116569);color:white;border:1px solid #ebcf98}
 .bm-price.selected strong{color:#ebcf98}
-@media(prefers-reduced-motion:no-preference){.bm-price:hover,.bm-price:focus-visible{transform:translateY(-5px)}.bm-price:active{transform:scale(1.03)}}
+
 .bm-msg{padding:12px 16px;justify-self:start;border-radius:18px 18px 0 18px;background:#fff;border:1px solid #dae5e4;max-width:88%}
 .bm-msg.mine{justify-self:end;background:#e5f3ef;border-radius:18px 18px 18px 0}
 .bm-messages:empty{display:none}
@@ -783,14 +782,14 @@ body:has(.g-hero){background:var(--ivory)}
  .bm-aside .bm-range a.button{font-size:12px;line-height:1.4;white-space:normal;min-height:34px;padding:4px;color:#07585c;background:#faf0dc}
  .bm-hero>div>span,.bm-hero p{display:none}
  .mx .bm-hero h1{font-size:21px;line-height:1.4;margin:0}
- .mx:has(.bm-hero){gap:10px}
+ .mx:has(.bm-hero){gap:var(--card-gap)}
 
  .bm-card .bm-data small{font-size:12px}
  .bm-card .bm-data b{line-height:1.4}
- .bm-panel .bm-tabs{display:flex;flex-wrap:wrap;gap:3px;max-width:100%}
+ .bm-panel .bm-tabs{display:flex;flex-wrap:wrap;gap:9px 5px;max-width:100%}
  .bm-tabs a.button{flex:1 1 28%;min-height:33px;white-space:normal;padding:3px 4px;height:auto}
- .bm-panel:has(.bm-tabs){padding:10px 12px;gap:8px}
- .bm-stream,.bm-layout{gap:10px}
+ .bm-panel:has(.bm-tabs){padding:12px;gap:var(--action-gap)}
+ .bm-stream,.bm-layout{gap:var(--card-gap)}
  .bm-actions .button{min-height:40px}
  .bm-hero .bm-start .button{padding:7px 6px;min-height:45px}
  .bm-stream .bm-line h2{font-size:15px}
@@ -812,9 +811,9 @@ body:has(.g-hero){background:var(--ivory)}
 .bp-funders .bm-price{padding:24px;display:flex;flex-direction:column;align-items:stretch;gap:15px;border:1px solid #cddfdb;box-shadow:0 6px 16px #06383408;line-height:1.65;border-radius:23px;transition:box-shadow .2s,transform .2s}
 .bp-funders .bm-price.selected{background:linear-gradient(145deg,#0e6566,#073b40 90%);color:white;border-color:#cda869;box-shadow:0 10px 28px #073f4319}
 .bp-funders .bm-price .bp-name{display:flex;align-items:center;gap:10px;font-size:19px;line-height:1.4;min-height:40px;font-weight:700}
-.bp-name svg{width:40px;height:40px;padding:10px;color:#795624;border-radius:14px;background:#f9efda}
-.bp-funders .selected .bp-name svg{color:#f3ce89;background:#ffffff18}
-.bp-funders .selected .bp-name small{margin-inline-start:auto;padding:4px 9px;border-radius:20px;background:#fff3d5;color:#614718;font-size:11px;font-weight:700}
+.bp-name>svg{width:40px;height:40px;padding:10px;color:#795624;border-radius:14px;background:#f9efda}
+.bp-funders .selected .bp-name>svg{color:#f3ce89;background:#ffffff18}
+
 .bp-funders .bm-price>strong{font-size:17px;line-height:1.25}.bp-funders .bm-price>strong bdi{font:700 36px/1.2 Arial,sans-serif;vertical-align:middle;margin-inline-end:4px}
 .bp-summary{font-size:15px;min-height:3.3em}
 .bp-funders .bm-ticks{display:grid;gap:14px;border-top:1px solid #bacdc972;padding-top:18px;font-size:14px;font-weight:400;flex:1;align-content:start}
@@ -822,12 +821,12 @@ body:has(.g-hero){background:var(--ivory)}
 .bp-funders .bm-ticks>span>span{display:block;min-width:0;line-height:1.72}
 .bp-funders .bm-ticks svg{width:18px;height:18px;margin-top:3px;color:#10786e;stroke-width:2.25}
 .bp-funders .selected .bm-ticks svg{color:#ebcf98}
-.bp-funders .bm-use{font-weight:700;font-size:14px}
+
 .bp-funders .bm-price:not(.selected) .bm-use{background:#e9f4f1;color:#095754}
 .mx .bp-note{display:block;margin:16px auto;text-align:center}
 .mx .bp-badge{display:inline-flex;align-items:center;gap:4px}
 .bp-badge svg{width:14px;height:14px}
-.bp-filters,.bp-picks{display:grid;gap:9px;grid-template-columns:repeat(2,minmax(0,1fr));margin-block:10px}
+.bp-filters,.bp-picks{display:grid;gap:var(--action-gap);grid-template-columns:repeat(2,minmax(0,1fr));margin-block:10px}
 .bp-compare .table-scroll{margin-top:16px;max-width:100%}
 .bp-compare table{width:100%;min-width:0}
 .bp-compare th,.bp-compare td{min-width:102px;white-space:normal;padding:10px;font-size:13px;text-align:start}
@@ -845,7 +844,7 @@ body:has(.g-hero){background:var(--ivory)}
 @media(max-width:760px){
  .bp-funders .bm-prices,.bp-picks,.bp-filters{grid-template-columns:minmax(0,1fr)}
  .bp-applicant>div{flex:1 1 100%}.bp-applicant{justify-content:space-between;gap:12px}
- .bp-applicant .button{font-size:13px;min-height:40px;padding:6px 12px}
+ 
  .bp-funders .bm-price{padding:21px;gap:12px}
  .bp-funders .bm-ticks{padding-top:14px;gap:9px}
  .bp-summary{min-height:0}
@@ -936,7 +935,7 @@ body:has(.g-hero){background:var(--ivory)}
 .vx-roles{grid-template-columns:1fr 1fr 1.45fr auto}
 .vx-wrap .bm-switch,.cr-pick form[data-f5-form=b-role]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .cr-pick{width:min(100%,410px);margin:auto}
-.cr-pick .button,.cr-priority .button,.vx-wrap .bm-switch .button{white-space:normal;min-width:0;line-height:1.6;padding:10px 12px}
+.cr-pick .button,.vx-wrap .bm-switch .button{white-space:normal;min-width:0;line-height:1.6;padding:10px 12px}
 .cr-hint,.cr-tier,.cr-lock,.cr-panel{padding:14px 16px;background:#eef7f4;border:1px solid #cde3dc;border-radius:16px;color:#094c50;font-size:14px}
 .cr-hint{line-height:1.8;font-weight:600}
 .cr-tier,.cr-lock{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}
@@ -950,18 +949,18 @@ body:has(.g-hero){background:var(--ivory)}
 .cr-panel [data-contact-content]:not(:empty){display:grid;margin-top:15px;gap:12px;padding:16px;background:white;border-radius:12px;overflow-wrap:anywhere}
 .cr-panel a[dir=ltr]{text-align:center;text-decoration:underline;color:#064d52}
 .cr-premium{background:linear-gradient(120deg,#fffcf6,#f9efd9);border-color:#e6d2ab}
-.cr-premium .cr-priority{flex:1 1 100%;display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.cr-premium .cr-priority{flex:1 1 100%;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:var(--action-gap);margin-top:6px}
 .cr-premium>strong{font-size:18px}
 .cr-premium>strong bdi{font:700 31px Arial}
 .cr-premium h2,.bp-funders .bm-line h2{font-size:20px;color:#073f43;margin:0}
-.bp-funders .bm-line{margin:0 0 16px}
+.bp-funders .bm-line{margin:0 0 26px}
 .bp-funders .bm-prices>.mx-form{display:flex;flex-direction:column}
 .bp-funders .bm-prices .bm-price{width:100%;min-width:0}
 .bp-funders .bm-price .bp-summary{font-weight:700}
-.bp-funders .bm-price .bp-name{flex-wrap:wrap}
-.cr-priority .button{flex:1 1 200px}
+
+
 @media(max-width:800px){.vx-roles{grid-template-columns:1fr 1fr}.cr-lock>div{flex-basis:70%}}
-@media(max-width:530px){.vx-roles{grid-template-columns:minmax(0,1fr)}.cr-lock .button{width:100%}.vx-wrap .bm-switch .button{font-size:13px}.cr-tier .button.ghost{padding:4px;font-size:12px}.cr-tier{gap:2px}.cr-priority .button{min-height:44px}}
+@media(max-width:530px){.vx-roles{grid-template-columns:minmax(0,1fr)}.cr-lock .button{width:100%}.vx-wrap .bm-switch .button{font-size:13px}.cr-tier .button.ghost{padding:4px;font-size:12px}.cr-tier{gap:2px}}
 .mi-fields{display:grid;gap:14px;min-width:0;margin:0;padding:16px;border:1px solid #caddd8;border-radius:17px;background:#f7faf9}
 .mi-fields legend{padding:0 8px;color:#0b5454;font-weight:700;font-size:15px}
 .mi-fields .mx-fields{margin:0;min-width:0}
@@ -1036,7 +1035,7 @@ body:has(.g-hero){background:var(--ivory)}
 .mw-ticket h2 bdi{font-size:clamp(42px,4.6vw,60px);font-variant-numeric:tabular-nums;letter-spacing:-1.5px}
 .mx .mw-ticket p{color:#e7f6f3;max-width:410px;font-size:14px}
 .mx .mw-art{width:33%;max-width:170px;height:auto;filter:drop-shadow(2px 8px 10px #052f3344)}
-.mw-share,.mw-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mw-share,.mw-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--action-gap)}
 .mw-share .button{white-space:normal;min-width:0;padding:11px 6px;gap:7px;font-size:14px}
 .mw-stats>div{display:grid;align-content:center;gap:4px;padding:14px 16px;background:#f0f7f5;border-radius:14px;line-height:1.65}
 .mw-stats>div:nth-last-child(2){background:#faf5e9}
@@ -1082,12 +1081,88 @@ body:has(.g-hero){background:var(--ivory)}
  .mw-stats strong{font-size:17px}
  .mw-stats span{font-size:12px}
  .mw-admin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
- .mw-share{gap:8px}
+ .mw-share{column-gap:8px}
  .mw-share .button{gap:5px}
  .mw-share .icon{width:17px;height:17px}
  .mw-code bdi{font-size:15px}
 }
 @media(max-width:360px){.mw-tabs a,.mw-share .button{font-size:12px}.mw-code{padding:9px 10px}.mw-code bdi{letter-spacing:.6px}.mw-share .button{padding-inline:3px}.mw-ticket{padding:16px}}
+/* Account actions and vertically adjacent cards */
+:root{--card-gap:20px;--action-gap:12px}
+@media(max-width:930px){:root{--card-gap:16px}}
+.account-settings{align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--card-gap)}
+.account-settings .summary-row strong{min-width:0;overflow-wrap:anywhere;text-align:end}
+.account-settings .form-actions,.account-settings .account-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--action-gap);align-items:stretch}
+.account-settings .form-actions{margin-top:var(--card-gap)}
+.account-settings .form-actions>.button,.account-settings .account-shortcuts>.button{padding:10px 12px;white-space:normal;line-height:1.65;text-align:center;min-width:0;min-height:48px}
+.account-settings .account-shortcuts{margin-top:var(--card-gap);padding-top:var(--card-gap);border-top:1px solid var(--rule)}
+.account-shortcuts .button:first-child{grid-column:1/-1}
+.account-shortcuts .button svg{flex:none;color:var(--teal)}
+.account-shortcuts .button:hover{background:var(--mist);border-color:#80b5ac}
+.account-settings .notice{margin:0}
+.workspace>.actions+.g-section,.workspace>.actions+.panel,.workspace>.panel+.panel,.workspace>.actions+.actions,.panel>.form-actions+.actions:not(.account-shortcuts){margin-block-start:var(--card-gap)}
+.workspace .g6-chips,.workspace .mw-stats,.workspace .mx-line,.workspace .choice-grid{row-gap:var(--action-gap)}
+.workspace .bm-tabs,.workspace .filters{row-gap:var(--action-gap)}
+.workspace .mx-nums,.workspace .mx-grid,.workspace .mx-columns,.workspace .bm-stream,.workspace .mw-stack,.workspace .vx-queue{row-gap:var(--card-gap)}
+@media(max-width:930px){
+ .account-settings{grid-template-columns:minmax(0,1fr)}
+ .workspace .mw-wrap,.workspace .mw-columns,.workspace .mw-balance,.workspace .vx-wrap,.workspace .bm-editor{row-gap:var(--card-gap)}
+}
+@media(max-width:600px){
+ .account-settings .account-shortcuts{grid-template-columns:minmax(0,1fr)}
+ .account-shortcuts .button{justify-content:start;font-size:14px;text-align:start;gap:11px}
+ .account-settings .form-actions>.button{font-size:13px;padding:9px 6px}
+ .account-settings .summary-row{flex-wrap:wrap;gap:8px 15px}
+ .account-settings .summary-row strong{margin-inline-start:auto}
+}
+/* Price cards keep highlighting separate from submitting a plan. */
+.bp-funders .bm-prices{gap:26px 20px;isolation:isolate}
+.mx [data-plan-card]{position:relative;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+/* Extend the native preview button across the card. Keep the independent controls above it. */
+.mx [data-plan-card] .bp-preview::after{content:"";position:absolute;inset:0;z-index:1;cursor:pointer;touch-action:manipulation;border-radius:22px}
+.mx [data-plan-card] :is(.bm-use,.bp-methods label){position:relative;z-index:2}
+.bp-preview{appearance:none;display:flex;align-items:center;text-align:start;gap:12px;background:transparent;border:0;color:inherit;font:inherit;font-weight:700;padding:0;width:100%;min-width:0;line-height:1.5}
+.bp-preview>span:first-of-type{min-width:0}
+.bp-check{display:grid;place-items:center;flex:none;visibility:hidden;width:23px;height:23px;margin-inline-start:auto;background:var(--honey);color:var(--deep);border-radius:50%}
+.bp-check .icon{width:15px;height:15px;stroke-width:3}
+.selected .bp-check{visibility:visible}
+.bp-preview:focus-visible,.bm-use:focus-visible,.bp-methods label:has(:focus-visible){outline:3px solid #b48230;outline-offset:4px;border-radius:12px}
+.selected .bp-preview:focus-visible,.selected .bm-use:focus-visible,.selected .bp-methods label:has(:focus-visible){outline-color:var(--honey)}
+.mx [data-plan-card] .bm-use{border:1px solid transparent;border-radius:12px;display:flex;align-items:center;justify-content:center;min-height:48px;font:inherit;font-size:15px;font-weight:700;line-height:1.55;padding:10px 15px;text-align:center;white-space:normal;background:var(--honey);color:var(--deep);width:100%;min-width:0;touch-action:manipulation}
+.mx [data-plan-card]:not(.selected) .bm-use{background:#e5f2ee;border-color:#bddbd5;color:#064649}
+.mx .cr-premium:not(.selected) .bm-use,.mx [data-plan-card]:not(.selected) .bm-use:hover{background:var(--petrol);color:white;border-color:var(--petrol)}
+.mx [data-plan-card].selected .bm-use:hover{background:var(--sand)}
+.mx [data-plan-card] .bm-use:active{box-shadow:inset 0 0 0 2px #b98842}
+.mx [data-plan-card].lifted{z-index:2;border-color:var(--champagne);box-shadow:0 0 0 2px var(--champagne),0 18px 28px -11px #042e3350}
+.mx .cr-premium.selected{background:linear-gradient(140deg,#106266,var(--deep));color:white}
+.cr-premium.selected :is(h2,strong){color:var(--honey)}
+.cr-premium.selected p{color:#eef9f6}
+.cr-premium .bp-name{width:fit-content;max-width:100%}
+.cr-premium .bp-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--action-gap)}
+.cr-premium .bp-methods label{display:flex;align-items:center;justify-content:center;gap:9px;padding:10px 12px;min-height:48px;border:1px solid var(--rule);background:#fff;color:var(--petrol);border-radius:12px;cursor:pointer;line-height:1.6}
+.cr-premium .bp-methods label:has(input:checked){background:var(--mist);border-color:#167673;box-shadow:inset 0 0 0 1px #167673}
+.mx-form .cr-premium .bp-methods input[type=radio]{appearance:auto;flex:none;accent-color:var(--teal);width:17px;height:17px;padding:0;margin:0;box-shadow:none}
+.mx [data-f5-form=b-assistance]{margin-top:6px}
+@media(max-width:920px){
+ .bp-funders .bm-prices{column-gap:15px}
+ .bp-funders .bm-price .bp-name{font-size:16px;gap:7px}
+ .bp-funders .bm-price .bp-name>svg{width:33px;height:33px;padding:8px}
+ .cr-premium .cr-priority{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:760px){
+ .bp-funders .bm-price .bp-name{font-size:18px;gap:10px}
+ .bp-funders .bm-price .bp-name>svg{width:40px;height:40px;padding:10px}
+ .cr-premium .bp-name{width:100%}
+}
+@media(max-width:570px){
+ .cr-premium .bp-methods{grid-template-columns:minmax(0,1fr)}
+ .cr-premium .bp-methods label{justify-content:start}
+}
+@media(prefers-reduced-motion:no-preference){
+ .mx [data-plan-card]{transition:transform .21s ease-out,box-shadow .21s ease-out,border-color .21s}
+ .mx [data-plan-card].lifted{transform:translateY(-7px) scale(1.016)}
+ .mx .cr-premium.lifted{transform:translateY(-7px) scale(1.008)}
+}
 </style>
   
   
@@ -1106,7 +1181,7 @@ body:has(.g-hero){background:var(--ivory)}
 <meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="مُيَسِّر">
-  <meta name="moyasser-release" content="1d7a769e9550575b">
+  <meta name="moyasser-release" content="11d2f571b502278c">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="./manifest.webmanifest"><style>
 @media(display-mode:standalone){
  body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
@@ -1232,7 +1307,7 @@ window.MOYASSER_CONFIG = Object.freeze({
   supabasePublishableKey: "sb_publishable_6rKTvbYHoLLflwRT6Cu2jw_GSRVab79",
   paymentsEnabled: false,
   supportEmail: "",
-  version: "7.5.0"
+  version: "7.6.0"
 });
 </script>
 <script>"use strict";
@@ -2999,22 +3074,37 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
   return back()+`<div class="bm-editor">${card(a,'detail',d)}${report(a,d)}${a.accountVerified?`<p class="vx-explain">${icon('verified')}${t('راجعت إدارة مُيَسِّر الهوية والرخصة للشركات. التوثيق يخصّ الحساب ولا يقيّم الملاءة المالية.','Moyasser reviewed ID and, for companies, the trade licence. Account verification does not assess creditworthiness.')}</p>`:''}<p>${warning()} ${safe()}</p>${intro}</div>`;
  }
 
-function plans(d){
+// A preview stays on this page. Only the submit button applies a subscription choice.
+ function plans(ctx,d){
    const inv=d.persona==='investor',catalogue=window.MoyasserMemberships(t,inv);
    const a=catalogue.special;
-   const special=inv?'':`<section class="bp-applicant cr-premium"><i>${icon('headset')}</i><div><h2>${a.name}</h2><p>${a.text}</p></div><strong>${amount(a.price)}</strong>
-    <div class="cr-priority">${link(t('طلب تمويل بنكي','Bank funding request'),'#funding/channels','outline','building')}${link(t('طلب مدير حساب','Request an account manager'),'#funding/manager','primary','headset')}</div></section>`;
+   const picked=ctx.previewPrice??d.plan;
+   const attrs=price=>`data-plan-card="${price}" class="${price===a?.price?'bp-applicant cr-premium':'bm-price'}${picked===price?' selected':''}${ctx.previewPrice===price?' lifted':''}"`;
+   const preview=(price,name,ic='')=>`<button class="bp-name bp-preview" type="button" aria-pressed="${picked===price}" aria-label="${e(t('تحديد باقة ','Highlight plan ')+name+' · '+fmt(price)+' '+t('درهم','AED'))}">${ic?icon(ic):''}<span>${name}</span><span class="bp-check" aria-hidden="true">${icon('check')}</span></button>`;
+   const choose=price=>`<button type="submit" value="${price}" class="bm-use" aria-label="${e(t('اختر الباقة','Choose plan')+' · '+fmt(price)+' '+t('درهم','AED'))}">${t('اختر الباقة','Choose plan')}</button>`;
+   const option=(value,title,ic)=>`<label><input type="radio" name="service" value="${value}" ${(ctx.assistance||'channels')===value?'checked':''}>${icon(ic)}<span>${title}</span></label>`;
+   const special=inv?'':form('b-assistance',`<article ${attrs(a.price)}><i>${icon('headset')}</i><div><h2>${preview(a.price,a.name)}</h2><p>${a.text}</p></div><strong>${amount(a.price)}</strong>
+     <div class="cr-priority"><div class="bp-methods" role="radiogroup" aria-label="${t('نوع الخدمة','Service')}">
+     ${option('channels',t('طلب تمويل بنكي','Bank funding request'),'building')}${option('manager',t('طلب مدير حساب','Request an account manager'),'headset')}</div>
+     ${choose(a.price)}</div></article>`);
    return `<div class="bp-title"><h1 id="page-title" tabindex="-1">${t('باقات مُيَسِّر','Moyasser plans')}</h1><p>${catalogue.free}</p></div>
     <div class="cr-pick">${form('b-role',['applicant','investor'].map(k=>choice(k,roleName(k==='investor'),k===d.persona?'primary':'outline',`aria-pressed="${k===d.persona}"`)).join(''))}</div>
     <section class="bp-funders"><div class="bm-line"><h2>${inv?t('باقات المموّل','Funder plans'):t('باقات طالب التمويل','Applicant plans')}</h2>${!inv&&d.plan?form('b-range',choice(0,t('كل المبالغ','All amounts'),'ghost')):''}</div>
-    <div class="bm-prices">${catalogue.plans.map(({name,price,summary,benefits},i)=>{
-      const active=d.plan===price;
-      return form('b-range',`<button type="submit" value="${price}" class="bm-price ${active?'selected':''}" aria-pressed="${active}">
-       <span class="bp-name">${icon(['briefcase','layers','sparkle'][i])}${name}${active?`<small>${t('اختيارك','Selected')}</small>`:''}</span>
+    <div class="bm-prices">${catalogue.plans.map(({name,price,summary,benefits},i)=>form('b-range',`<article ${attrs(price)}>
+       ${preview(price,name,['briefcase','layers','sparkle'][i])}
        <strong>${amount(price)}${inv?` <small>${t('شهرياً','/ month')}</small>`:''}</strong><span class="bp-summary">${summary}</span>
        <span class="bm-ticks">${benefits.map(s=>`<span>${icon('check')}<span>${s}</span></span>`).join('')}</span>
-       <span class="bm-use">${inv&&d.free&&!active?t('اختيار الباقة','Select plan'):inv?t('عرض طلبات التمويل','Browse requests'):t('عرض المموّلين','Browse funders')}</span></button>`);
-    }).join('')}</div></section>${special}<small class="bp-note">${catalogue.note}</small>`;
+       ${choose(price)}</article>`)).join('')}</div></section>${special}<small class="bp-note">${catalogue.note}</small>`;
+ }
+ function preview(ctx,card){
+   ctx.previewPrice=Number(card.dataset.planCard);
+   const method=card.querySelector('input[name=service]:checked');
+   if(method)ctx.assistance=method.value;
+   for(const el of card.closest('#mx-live').querySelectorAll('[data-plan-card]')){
+     el.classList.toggle('selected',el===card);
+     el.classList.toggle('lifted',el===card);
+     el.querySelector('.bp-preview').setAttribute('aria-pressed',String(el===card));
+   }
  }
  function amountNote(high,low,selected,inv){
    const price=window.MoyasserFee(high);
@@ -3074,7 +3164,7 @@ function plans(d){
   return call('home');
  }
  function view(ctx,d){
-  if(ctx.page==='subscriptions')return plans(d);
+  if(ctx.page==='subscriptions')return plans(ctx,d);
   if(ctx.page==='listing')return detail(d);
   if(ctx.page==='market'||ctx.page==='moderate')return feed(ctx,d,ctx.page==='moderate');
   if(ctx.page==='connections')return inbox(ctx,d);
@@ -3099,10 +3189,15 @@ function plans(d){
   if(op==='unwatch'||op==='seen'){
     await call(op,{through:ctx.data.latest});ctx.offset=0;if(op==='unwatch')ctx.filters={};return;
   }
-  if(op==='role'){await call('enter',{kind:val});ctx.offset=0;ctx.filters={};if(['alerts','recommended'].includes(ctx.id))return 'market';return}
+  if(op==='assistance'){
+   if(ctx.page!=='subscriptions'||ctx.data.persona!=='applicant'||!['channels','manager'].includes(d.service)||!clicked?.matches('.bm-use'))return false;
+   return 'funding/'+d.service;
+  }
+  if(op==='role'){await call('enter',{kind:val});delete ctx.previewPrice;delete ctx.assistance;ctx.offset=0;ctx.filters={};if(['alerts','recommended'].includes(ctx.id))return 'market';return}
   if(op==='range'){
    const role=ctx.data.persona;
    await call('plan',{kind:role,price:val});
+   if(ctx.page==='subscriptions'&&val==='0'){delete ctx.previewPrice;return}
    if(ctx.page==='market'){ctx.offset=0;ctx.filters={};ctx.compared=null;return}
    return role==='investor'?'market/applicant':'market/investor';
   }
@@ -3138,7 +3233,7 @@ function plans(d){
   }
   throw Error('bad_input');
  }
- return {routes,load,view,save,listen,stop};
+ return {routes,load,view,save,listen,stop,preview};
 };
 </script>
 <script>"use strict";
@@ -3402,7 +3497,7 @@ window.MoyasserRewards=function({G,S,t,e,icon,link,toast,btn,send,check,sel,fiel
  const titles={member:['دعواتي ومكافآتي','Invites & rewards'],wallet:['محفظتي','My wallet'],'reward-review':['مكافآت الدعوات والسحوبات','Rewards & withdrawals']};
  const money=fils=>amount(fils/100);
  const methodsGrid=()=>sel(t('طريقة الاستلام','Payout method'),'method',methods,'',t('اختر طريقة الاستلام','Choose a method'));
- const url=code=>'https://adelraslan26-spec.github.io/moyasser-return/app/?v=75&invite='+encodeURIComponent(code)+'#signup';
+ const url=code=>'https://adelraslan26-spec.github.io/moyasser-return/app/?v=76&invite='+encodeURIComponent(code)+'#signup';
  const invitation=()=>t('دعوة للانضمام إلى مُيَسِّر. اعرض احتياجك للتمويل أو اكتشف مشاريع جديدة.','Join me on moyasser to share a financing request or discover projects.');
  const draw=path=>`<svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
  const pict={
@@ -3962,7 +4057,7 @@ window.MoyasserFinance=function({S,D,G,providers,docNames,t,icon,e,go,render,lin
    if(op.startsWith('b-')){
      const path=await board.save(f,ctx,op.slice(2),d,clicked);
      if(current!==ctx||path===false)return;
-     if(path)go(path,{replace:!['compose','role'].includes(op.slice(2))});else await load(ctx);
+     if(path)go(path,{replace:ctx.page!=='subscriptions'&&!['compose','role'].includes(op.slice(2))});else await load(ctx);
      return;
    }
    if(op==='submit'){
@@ -3989,21 +4084,32 @@ window.MoyasserFinance=function({S,D,G,providers,docNames,t,icon,e,go,render,lin
    }
    await load(ctx);
  }
+ document.addEventListener('keydown',event=>{
+   if(event.key==='Enter'&&event.target.matches('[data-plan-card] input[type=radio]'))event.preventDefault();
+ });
  document.addEventListener('submit',async event=>{
    const f=event.target,op=f.dataset.f5Form;if(!op)return;
    event.preventDefault();const ctx=current;if(!ctx||busy||!f.reportValidity())return;
+   if(ctx.page==='subscriptions'&&f.querySelector('[data-plan-card]')&&!event.submitter?.matches('.bm-use'))return;
    const alert=f.querySelector('.mx-error'),button=event.submitter||f.querySelector('button[type=submit]');
    const data=Object.fromEntries(new FormData(f));busy=true;alert.hidden=true;button.disabled=true;button.setAttribute('aria-busy','true');
    try{await save(f,ctx,op,data,button)}
    catch(err){if(ctx===current){if(!S.state.user){reset();go('auth');return}alert.textContent=error(err);alert.hidden=false;alert.scrollIntoView({block:'nearest'})}}
    finally{busy=false;button.disabled=false;button.removeAttribute('aria-busy')}
  });
- document.addEventListener('input',event=>{if(current&&event.target.closest('[data-f5-form]'))current.dirty=true;if(event.target.form?.dataset.f5Form==='submit'&&event.target.name==='amount')updatePrice(event.target.form)});
+ document.addEventListener('input',event=>{if(current&&current.page!=='subscriptions'&&event.target.closest('[data-f5-form]'))current.dirty=true;if(event.target.form?.dataset.f5Form==='submit'&&event.target.name==='amount')updatePrice(event.target.form)});
  document.addEventListener('change',event=>{
-   const f=event.target.form;if(!current||!f?.dataset.f5Form)return;current.dirty=true;verification.update(f,event.target);formUpdate(f,event.target.name);
+   const f=event.target.form;if(!current||!f?.dataset.f5Form)return;
+   if(current.page==='subscriptions'&&f.dataset.f5Form==='b-assistance'){board.preview(current,f.querySelector('[data-plan-card]'));return}
+   current.dirty=true;verification.update(f,event.target);formUpdate(f,event.target.name);
  });
  document.addEventListener('click',async event=>{
-   const b=event.target.closest('[data-f5]');if(!b||busy)return;const action=b.dataset.f5;
+   if(busy)return;
+   if(current?.page==='subscriptions'){
+     const card=event.target.closest('[data-plan-card]');
+     if(card&&!event.target.closest('.bm-use')){board.preview(current,card);return}
+   }
+   const b=event.target.closest('[data-f5]');if(!b)return;const action=b.dataset.f5;
    if(action==='pick'){
     if(document.getElementById('auth-form')?.querySelector('[type=submit]:disabled'))return;
     pick=b.dataset.kind;
@@ -4326,7 +4432,7 @@ window.MoyasserFinance=function({S,D,G,providers,docNames,t,icon,e,go,render,lin
   }
   function settingsPage(){
     return `${title(t('إعدادات الحساب','Account settings'))}
-      <div class="grid-2">
+      <div class="grid-2 account-settings">
         <section class="panel">
           ${panelHead(t('بيانات حسابك','Your account'))}
           <div class="summary-row"><span>${t('الاسم','Name')}</span><strong>${e(S.state.user.name)}</strong></div>
@@ -4336,7 +4442,7 @@ window.MoyasserFinance=function({S,D,G,providers,docNames,t,icon,e,go,render,lin
             ${button(t('تحديث البيانات','Refresh data'),'refresh-data','outline')}
             ${button(t('تسجيل الخروج','Sign out'),'sign-out','danger')}
           </div>
-          <div class="actions">${link(t('بطاقة التواصل','Contact card'),'#contact-card','outline small','user')}${link(t('توثيق حساب طالب التمويل','Verify applicant account'),'#verification/applicant','outline small','verified')}${link(t('توثيق حساب المموّل','Verify funder account'),'#verification/investor','outline small','verified')}${link(t('اعتماد الشراكة','Partner access'),'#capital','outline small','wallet')}${link(t('حساب جهة تمويل','Institution account'),'#institutions','outline small','building')}</div>
+          <div class="actions account-shortcuts">${link(t('بطاقة التواصل','Contact card'),'#contact-card','outline small','user')}${link(t('توثيق حساب طالب التمويل','Verify applicant account'),'#verification/applicant','outline small','verified')}${link(t('توثيق حساب المموّل','Verify funder account'),'#verification/investor','outline small','verified')}${link(t('اعتماد الشراكة','Partner access'),'#capital','outline small','wallet')}${link(t('حساب جهة تمويل','Institution account'),'#institutions','outline small','building')}</div>
         </section>
         <section class="panel">
           ${S.state.user.provider==='google'?notice(t('تدخل إلى حسابك باستخدام Google. يمكنك إدارة كلمة مرورك من حساب Google.','You sign in with Google. Manage your password in your Google Account.')):`${panelHead(t('تغيير كلمة المرور','Change password'))}
