@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-ZhSltx9ljSyeaaSozEpugEjVqemE4ijwokKLmgyJHVc=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-CxZu3i8GxtkFZ9eU08OAxnd0ve+ir68OjtGZPC5YY9A=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-JT2FoDzMXxZ7uxB0VjbW0vdvZvK2PhdBzp9042kYirs=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-UDeXHqrhPUovYoEPVkZCOBXTxwbuCIQDDMtqbbunZrg=' 'sha256-hdrr/WWV3K5rlYRQVqxHFrhk7aYYjqwF9cKMT653L6w=' 'sha256-4hGTWcvJEqv7s+sfLPPyhQ/7LY0OkhyPe7jFJfwEax0=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-z4j7wDs027wrqprvq+bNTbLISZjy0T2jZuGb/APmL1I=' 'sha256-GwB6qEsyobbjDeW+RmomGp+FZdGI9RdfkqfMwaxwtOI=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-Xte8SwQpzaEBz/GvHa2dLSwsK9gcHGaPNFZ+Xi3FoXc=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-EFjlnP2RageuFE2bPEA2VslV+QXlTLfeeABw0KI1F/4=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-4A6pyGSueRahcFpZv/FSALR2yApzHZBS3oWJNpeXB94=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-UDeXHqrhPUovYoEPVkZCOBXTxwbuCIQDDMtqbbunZrg=' 'sha256-hdrr/WWV3K5rlYRQVqxHFrhk7aYYjqwF9cKMT653L6w=' 'sha256-4hGTWcvJEqv7s+sfLPPyhQ/7LY0OkhyPe7jFJfwEax0=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-fhql3l2qB4laJrUFvDFc3DHx61OZ4QgtqiV550KcWFE=' 'sha256-1BJySOzaxg251+0j6HTGkEPrdu+PnkydrHnA9BdZBoA=' 'sha256-EhGyYQborymPv7KsybvMzxAuI7Y4Z2W7ZowGmMQSNSo=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#073F43">
   <meta name="description" content="تسجيل الدخول إلى مُيَسِّر لطالبي التمويل والمموّلين وممثلي الجهات، وتقديم الطلبات ومتابعتها.">
@@ -1012,7 +1012,84 @@ body:has(.g-hero){background:var(--ivory)}
  .mi-report[open] summary,.mi-report[open] button{display:none!important}
  .mi-report section{display:block!important;color:#111}.mi-report section>*{margin:0 0 10pt}
 }
+.mw-wrap,.mw-stack,.mw-balance,.mw-columns,.mw-share,.mw-stats,.mw-event{display:grid;grid-template-columns:minmax(0,1fr);gap:17px;min-width:0}
+.mw-invite,.mw-code,.mw-title,.mw-customer,.mw-ok{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}
+.mw-invite,.mw-code{border-radius:14px;font-weight:bold;color:var(--petrol);background:var(--sand);padding:10px 15px;font-size:13px}
+.mw-invite{margin:8px 0 12px;padding:5px 12px}
+.mw-invite bdi,.mw-code bdi{letter-spacing:1.2px;direction:ltr;font-variant-numeric:tabular-nums}
+.mw-code{border:1px dashed #ceb78c;background:#fdf9f1;margin-bottom:14px}
+.mw-code bdi{font-size:17px}
+.mw-wrap .mx-box{margin:0}
+.mw-wrap .mx-bar{margin-bottom:-9px}
+.mw-columns,.mw-balance{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start}
+.mw-stack{align-content:start}
+.mw-tabs{display:flex;align-items:stretch;gap:4px;background:#e3eeec;border-radius:16px;padding:5px}
+.mw-tabs a{display:flex;justify-content:center;align-items:center;flex:1;min-width:0;border-radius:12px;padding:10px 4px;min-height:44px;font-weight:bold;line-height:1.65;text-align:center;color:var(--petrol);font-size:14px;transition:background-color .18s}
+.mw-tabs a:hover{background:#f2f9f6}
+.mw-tabs a[aria-current=page]{background:white;box-shadow:0 2px 6px #073f4317;color:var(--deep)}
+.mw-ticket{position:relative;isolation:isolate;display:flex;align-items:center;min-height:214px;border-radius:24px;overflow:hidden;padding:clamp(20px,2.15vw,32px);background:radial-gradient(ellipse at 10% 5%,#167879,transparent 66%),linear-gradient(132deg,#075457,var(--deep));color:#f5fcfa;box-shadow:inset 0 0 0 1px #163c3826,0 6px 20px #06393912}
+[dir=ltr] .mw-ticket{background:radial-gradient(ellipse at 90% 9%,#167879,transparent 66%),linear-gradient(-120deg,#075457,var(--deep))}
+.mw-ticket:before{content:"";position:absolute;z-index:-1;inset-inline-end:-40px;top:-155px;width:320px;height:280px;border:1px solid #faeed122;border-radius:40%;transform:rotate(-29deg);box-shadow:0 0 0 16px #fffcf009,0 0 0 32px #fffcf009,0 0 0 48px #fffcf009}
+.mw-ticket>div{flex:1;min-width:0}
+.mw-ticket>div>span{display:flex;align-items:center;gap:8px;font-weight:bold;font-size:15px}
+.mx .mw-ticket h2{display:flex;align-items:baseline;gap:9px;color:var(--honey);font-size:21px;font-weight:bold;line-height:1.3;margin:4px 0 8px;flex-wrap:wrap}
+.mw-ticket h2 bdi{font-size:clamp(42px,4.6vw,60px);font-variant-numeric:tabular-nums;letter-spacing:-1.5px}
+.mx .mw-ticket p{color:#e7f6f3;max-width:410px;font-size:14px}
+.mx .mw-art{width:33%;max-width:170px;height:auto;filter:drop-shadow(2px 8px 10px #052f3344)}
+.mw-share,.mw-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mw-share .button{white-space:normal;min-width:0;padding:11px 6px;gap:7px;font-size:14px}
+.mw-stats>div{display:grid;align-content:center;gap:4px;padding:14px 16px;background:#f0f7f5;border-radius:14px;line-height:1.65}
+.mw-stats>div:nth-last-child(2){background:#faf5e9}
+.mw-stats>div:last-child{background:#e3f1ed}
+.mw-stats strong{font-size:19px;color:var(--deep);line-height:1.5;font-variant-numeric:tabular-nums}
+.mw-stats span{font-size:13px;color:var(--secondary)}
+.mw-stats+.button{margin-top:14px;width:100%}
+.mx .mw-steps{list-style:none;padding:0;counter-reset:step;display:grid;gap:10px;margin:0 0 12px}
+.mw-steps li{counter-increment:step;display:flex;align-items:baseline;gap:10px;font-size:14px}
+.mw-steps li:before{content:counter(step);display:grid;place-items:center;font-weight:bold;color:var(--teal);background:var(--mist);border-radius:50%;width:25px;height:25px;flex:none;font-size:12px}
+.mx .mw-ok{justify-content:flex-start;color:var(--teal);font-size:14px}
+.mw-drawer{border-radius:14px;background:white;border:1px solid var(--rule);color:var(--text);min-width:0}
+.mw-drawer summary{padding:12px 16px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:bold;font-size:14px;list-style:none;gap:8px}
+.mw-drawer summary::-webkit-details-marker{display:none}
+.mw-drawer summary:after{content:'+';font-size:21px;line-height:1}
+.mw-drawer[open] summary:after{content:'−'}
+.mw-drawer .mx-form{padding:6px 16px 16px;display:grid;gap:12px;margin:0;grid-template-columns:minmax(0,1fr)}
+.mw-withdraw{margin-top:14px;border:0;background:var(--honey)}
+.mw-withdraw[open]{background:white}
+.mw-balance{align-items:stretch}
+.mw-balance .mw-stats>div{background:white;border:1px solid var(--rule)}
+.mw-history{display:grid;grid-template-columns:minmax(0,1fr);margin:0}
+.mw-wrap .mx-empty{border:0;box-shadow:none;padding:25px 8px 10px}
+.mw-event{padding:18px 0;gap:10px}
+.mw-event+.mw-event{border-top:1px solid var(--rule)}
+.mw-event:last-child{padding-bottom:0}
+.mw-event .mx-tag{max-width:100%}
+.mw-title strong{color:var(--teal)}
+.mw-customer{color:var(--secondary);font-size:14px;font-weight:bold}
+.mw-log{margin-bottom:8px}
+@media(max-width:1080px){.mw-columns,.mw-balance{grid-template-columns:minmax(0,1fr)}.mw-ticket{min-height:192px}.mw-art{margin-inline-start:auto}}
+@media(max-width:650px){
+ .mw-wrap,.mw-stack,.mw-balance,.mw-columns{gap:13px}
+ .mw-tabs a,.mw-share .button{font-size:13px}
+ .mw-tabs{padding:4px;gap:2px}
+ .mw-ticket{min-height:0;padding:18px 20px;border-radius:19px}
+ .mx .mw-art{position:absolute;inset-inline-end:10px;top:6px;width:101px;max-width:36%}
+ .mw-ticket h2 bdi{font-size:40px}
+ .mw-ticket>div>span{font-size:14px}
+ .mx .mw-ticket h2{font-size:17px;margin:4px 0 11px}
+ .mx .mw-cash h2{margin-bottom:4px}
+ .mw-stats>div{padding:11px}
+ .mw-stats strong{font-size:17px}
+ .mw-stats span{font-size:12px}
+ .mw-admin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mw-share{gap:8px}
+ .mw-share .button{gap:5px}
+ .mw-share .icon{width:17px;height:17px}
+ .mw-code bdi{font-size:15px}
+}
+@media(max-width:360px){.mw-tabs a,.mw-share .button{font-size:12px}.mw-code{padding:9px 10px}.mw-code bdi{letter-spacing:.6px}.mw-share .button{padding-inline:3px}.mw-ticket{padding:16px}}
 </style>
+  
   
   
   
@@ -1029,7 +1106,7 @@ body:has(.g-hero){background:var(--ivory)}
 <meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="مُيَسِّر">
-  <meta name="moyasser-release" content="99cfdb63e421a8e8">
+  <meta name="moyasser-release" content="1d7a769e9550575b">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="./manifest.webmanifest"><style>
 @media(display-mode:standalone){
  body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
@@ -1155,7 +1232,7 @@ window.MOYASSER_CONFIG = Object.freeze({
   supabasePublishableKey: "sb_publishable_6rKTvbYHoLLflwRT6Cu2jw_GSRVab79",
   paymentsEnabled: false,
   supportEmail: "",
-  version: "7.4.0"
+  version: "7.5.0"
 });
 </script>
 <script>"use strict";
@@ -1469,7 +1546,7 @@ window.MOYASSER_CONFIG = Object.freeze({
     const own=companies[0];
     const next=blank(state.language);
     next.hub=serviceData(hub);next.prices=prices?.basic?prices:null;
-    next.user={id:user.id,email:user.email,provider:user.app_metadata?.provider,name:profile.display_name,role:profile.role};
+    next.user={id:user.id,email:user.email,provider:user.app_metadata?.provider,firstLogin:Math.abs(Date.parse(user.last_sign_in_at)-Date.parse(user.created_at))<60000,name:profile.display_name,role:profile.role};
     if(own) {
       next.company={...own.data,id:own.id};
       next.assessment={...next.assessment,...own.assessment};
@@ -1740,6 +1817,13 @@ window.MOYASSER_CONFIG = Object.freeze({
     if(original!==state||!state.user)throw Error('session_expired');
     return result;
   }
+  async function wallet(op,p={}) {
+    const original=state;
+    if(!original.user)throw Error('session_expired');
+    const result=await post('/rest/v1/rpc/moy_wallet',{op,p},{signal:AbortSignal.timeout?.(22000)});
+    if(original!==state||!state.user)throw Error('session_expired');
+    return result;
+  }
   async function contact(op,p={}) {
     const original=state;
     if(!original.user)throw Error('session_expired');
@@ -1765,7 +1849,7 @@ window.MOYASSER_CONFIG = Object.freeze({
     return finance('attach',{id,path,consent:true,label:file.name.slice(0,160)});
   }
   const caseFile=path=>api('/storage/v1/object/authenticated/moyasser-cases/'+path,{file:true});
-  window.MoyasserStore={contact,proof,market,growth,finance,attachCase,caseFile,get state(){return state;},configured,save,init,setTeamView,signUp,signIn,signOut,changePassword,passwordRules,googleReady,googleLogin,
+  window.MoyasserStore={contact,proof,market,wallet,growth,finance,attachCase,caseFile,get state(){return state;},configured,save,init,setTeamView,signUp,signIn,signOut,changePassword,passwordRules,googleReady,googleLogin,
     updateCompany,saveAssessment,addDocument,getDocument,deleteDocument,submit,addMessage,updateStatus,
     addOffer,acceptOffer,createReport,service,saveProvider,refresh:loadRemote};
 })();
@@ -1977,7 +2061,7 @@ window.MoyasserGulf = function(ctx) {
   };
   const features=[
     ['academy','file','أكاديمية مُيَسِّر','Academy','دروس قصيرة واختبارات','Lessons and quizzes'],
-    ['member','user','دعواتي ومكافآتي','Membership','بطاقتك وتقدّمك','Your card and progress'],
+    ['member','wallet','دعواتي ومكافآتي','Invites & rewards','رابط الدعوة والمحفظة','Invite link and wallet'],
     ['tools','layers','حاسبات التمويل','Calculators','توزيع المبلغ ومقارنة التكاليف','Split funding and compare costs'],
     ['insights','grid','مؤشر الدليل','Directory insights','تغطية الدول والمنتجات','Coverage by country and product'],
     ['business','building','خدمات الأعمال','Business services','للمستثمرين والشركاء','For investors and partners'],
@@ -2002,7 +2086,7 @@ window.MoyasserGulf = function(ctx) {
     ['assessment','sparkle','تقييم الاحتياج','Assess your needs','حدّد الغرض والمبلغ','Set the purpose and amount'],
     ['reports','file','تقاريري','My reports','التقارير المحفوظة','Saved assessments'],
     ['plans','layers','إعداد تقرير','Create a report','اختر تفاصيل التقرير','Select report details'],
-    ...features.filter(x=>['tools','academy'].includes(x[0])),
+    ...features.filter(x=>['tools','academy','member'].includes(x[0])),
     ['business','briefcase','شراكات الأعمال','Business partnerships','استفسارات التعاون والتدريب','Contact the partnerships team']
    ];
    return `<section class="g-area bp-tools"><h2>${t('ملف المنشأة','Company file')}</h2>${cards(profile)}</section><section class="g-area bp-tools"><h2>${t('التقارير والموارد','Reports & resources')}</h2>${cards(tools)}</section>`;
@@ -2107,7 +2191,6 @@ window.MoyasserGulf = function(ctx) {
     '10 دفعات من 500 ورسم منفصل 100. كم تدفع إجمالاً؟','Ten payments of 500 plus a separate fee of 100. What is the total?', [['5,100','5,100'],['5,000','5,000']],0]
   ];
 
-  const invitation=()=>{const x=new URLSearchParams(location.search).get('invite');return /^[a-f0-9]{12}$/i.test(x||'')?x.toUpperCase():''};
   const milestones=()=>[Number(!!st().assessment.completed),Number(!!st().reports.length),member()?.courses.length||0,Math.min(3,member()?.invites||0)];
   const gifts=()=>[
     [2,t('قائمة تجهيز الاجتماع','Meeting checklist'),[
@@ -2153,20 +2236,20 @@ window.MoyasserGulf = function(ctx) {
   function academy(){
     const done=member()?.courses||[];
     return title(t('أكاديمية مُيَسِّر','moyasser Academy'),t('ثمانية دروس مجانية. أجب عن سؤال كل درس لتسجيل إنجازك في حسابك.','Eight free lessons. Answer each question to record your progress.'),link(t('الدورات المتقدمة','Advanced training'),'#contact/training','outline small'))+
-      `<div class="g-banner"><div><span>${t('مسار تطبيقي','LEARNING PATH')}</span><h2>${t('قبل طلب التمويل','Preparing to apply')}</h2></div><strong>${done.length} / ${lessons.length}</strong></div><div class="g-lessons">${lessons.map(([id,ar,en,pa,pe,qa,qe,answers],i)=>`<details class="g-detail" ${i===lessons.findIndex(c=>!done.includes(c[0]))?'open':''}><summary><span>0${i+1}</span> ${t(ar,en)} ${done.includes(id)?pill(t('مكتمل','Completed'),'green'):''}</summary><p>${t(pa,pe)}</p><b>${t(qa,qe)}</b><div class="actions">${answers.map((x,j)=>button(pair(x),'g-answer','outline small',`data-id="${id}" data-answer-id="${j}"`)).join('')}</div><div id="feedback-${id}" role="status"></div></details>`).join('')}</div>${done.length===lessons.length?button(t('تنزيل سجل إتمام الدروس PDF','Download learning record PDF'),'g-certificate','primary'):''}${st().user?link(t('عرض درجات العضوية','View membership levels'),'#member','soft'):link(t('سجّل الدخول لحفظ التقدّم','Sign in to save progress'),'#auth','primary')}`;
+      `<div class="g-banner"><div><span>${t('مسار تطبيقي','LEARNING PATH')}</span><h2>${t('قبل طلب التمويل','Preparing to apply')}</h2></div><strong>${done.length} / ${lessons.length}</strong></div><div class="g-lessons">${lessons.map(([id,ar,en,pa,pe,qa,qe,answers],i)=>`<details class="g-detail" ${i===lessons.findIndex(c=>!done.includes(c[0]))?'open':''}><summary><span>0${i+1}</span> ${t(ar,en)} ${done.includes(id)?pill(t('مكتمل','Completed'),'green'):''}</summary><p>${t(pa,pe)}</p><b>${t(qa,qe)}</b><div class="actions">${answers.map((x,j)=>button(pair(x),'g-answer','outline small',`data-id="${id}" data-answer-id="${j}"`)).join('')}</div><div id="feedback-${id}" role="status"></div></details>`).join('')}</div>${done.length===lessons.length?button(t('تنزيل سجل إتمام الدروس PDF','Download learning record PDF'),'g-certificate','primary'):''}${st().user?link(t('عرض درجات العضوية','View membership levels'),'#member/points','soft'):link(t('سجّل الدخول لحفظ التقدّم','Sign in to save progress'),'#auth','primary')}`;
   }
-  function loyalty(){
+  function progress(){
     const m=member();
     if(!hub())return unavailable();
     const pts=milestones(),score=pts.reduce((a,b)=>a+b,0);
     const levels=[[0,'برونزي','Bronze'],[2,'فضّي','Silver'],[4,'ذهبي','Gold'],[6,'بلاتيني','Platinum']];
     const level=levels.filter(r=>score>=r[0]).at(-1);
-    return title(t('بطاقتي ودعواتي','Card and invitations'),t('تابع إنجازاتك وشارك رمزك مع أصحاب الأعمال. لا تظهر أسماء المدعوين أو بياناتهم.','Track milestones and share a code. Invitees’ identities stay private.'),button(t('تحديث','Refresh'),'g-reload','outline small'))+`<div class="grid-2">
+    return `<div class="grid-2">
       <div><article class="g-card"><div><b>مُيَسِّر</b><small>moyasser</small></div><div><span>${t('عضوية الأعمال','Business membership')}</span><strong>${t(level[1],level[2])}</strong></div><footer><bdi>${m?e(m.code):'•••• •••• ••••'}</bdi>${icon('layers')}</footer></article>
       <p class="readonly-note">${t('بطاقة عضويتك تعرض مستوى تقدّمك في مُيَسِّر.','Your membership card reflects your progress.')}</p>
-      ${m?`<div class="actions">${button(t('انسخ الدعوة','Copy invitation'),'g-copy','primary')}</div>`:button(t('أنشئ رمز دعوتي','Create invitation code'),'g-enroll','primary')}</div>
-      <div>${selected(t('تقدّمي','My progress'),`<div class="g-levels">${levels.map(([n,a,b])=>`<span class="${score>=n?'ok':''}">${t(a,b)}<small>${n}+</small></span>`).join('')}</div>${row(t('تقييم مكتمل','Completed assessment'),pts[0]+' / 1')}${row(t('أول تقرير','First report'),pts[1]+' / 1')}${row(t('دروس الأكاديمية','Lessons completed'),pts[2]+' / '+lessons.length)}${row(t('الدعوات المرتبطة','Linked invites'),number(m?.invites||0))}<p class="readonly-note">${t('نقطة لكل إنجاز ولكل دعوة مرتبطة حتى ثلاث دعوات.','One point per milestone and per linked invitation, up to three invitations.')}</p>${link(t('أكمل الدروس','Continue lessons'),'#academy','soft small')}`)}
-      ${m?.linked?notice(t('تم ربط دعوة بهذا الحساب.','An invitation is linked to this account.')):selected(t('عندك رمز دعوة؟','Have a code?'),`<form id="g-ref"><label>${t('استخدم رمز حساب أقدم مرة واحدة','Use a code from an older account once')}<input name="code" required dir="ltr" maxlength="12" pattern="[A-Fa-f0-9]{12}" value="${invitation()}" placeholder="ABC123456789"></label><button class="button primary small">${t('اربط الدعوة','Link invitation')}</button></form>`)}</div></div>`+rewards();
+      </div>
+      <div>${selected(t('تقدّمي','My progress'),`<div class="g-levels">${levels.map(([n,a,b])=>`<span class="${score>=n?'ok':''}">${t(a,b)}<small>${n}+</small></span>`).join('')}</div>${row(t('تقييم مكتمل','Completed assessment'),pts[0]+' / 1')}${row(t('أول تقرير','First report'),pts[1]+' / 1')}${row(t('دروس الأكاديمية','Lessons completed'),pts[2]+' / '+lessons.length)}${row(t('الدعوات المرتبطة','Linked invites'),number(m?.invites||0))}<p class="readonly-note">${t('نقطة لكل إنجاز ولكل دعوة من أول ثلاث دعوات. مكافآت المحفظة تشمل كل دعوة مؤهلة.','One point per milestone and per linked invitation, up to three invitations. Wallet rewards apply to every qualifying referral.')}</p>${link(t('أكمل الدروس','Continue lessons'),'#academy','soft small')}`)}
+      </div></div>`+rewards();
   }
   const offers=[
     ['partner','briefcase','تعاون مهني','Professional partnerships','للمحاسبين والمستشارين الراغبين بالتعاون','For accountants and consultants'],
@@ -2240,7 +2323,7 @@ window.MoyasserGulf = function(ctx) {
         selected(t('تقييم الحساب','Account assessment'),'<p>'+describe(b)+'</p>'+button(t('احتفظ بالمحفوظ وتجاهل الإجابات الجديدة','Keep saved assessment and discard new answers'),'g-keep','outline'));
       }
       case 'academy':return academy();case 'plans':return plansPage();case 'checkout':return checkout();
-      case 'insights':return insights();case 'member':return loyalty();case 'contact':return contact(r.id);
+      case 'insights':return insights();case 'contact':return contact(r.id);
       case 'support':return support();case 'thread':return thread(r.id);
       case 'tools':return tools();case 'business':return business();
     }
@@ -2305,14 +2388,6 @@ window.MoyasserGulf = function(ctx) {
       if(gift&&unlocked(gift[0]))return window.MoyasserPDF.brief(gift[1],gift[2],language());
       return;
     }
-    if(act==='g-copy'){
-      const invite=t('استخدم رمز الدعوة في قسم «دعواتي ومكافآتي» في مُيَسِّر','Use this code under Membership in moyasser')+'\n'+member().code+'\nhttps://adelraslan26-spec.github.io/moyasser-return/app/?v=74&invite='+member().code+'#auth/applicant';
-      try{await navigator.clipboard.writeText(invite);toast(t('نُسخت الدعوة.','Invitation copied.'))}
-      catch{showModal(t('انسخ الدعوة','Copy invitation'),`<textarea readonly rows="5">${e(invite)}</textarea>`);modal.querySelector('textarea').select()}
-      return
-    }
-    if(act==='g-enroll')await S.service('enroll');
-    if(act==='g-reload')await S.service();
     if(act==='g-thread'){await S.service('thread',{id});go('thread/'+id);return}
     if(act==='g-close'){showModal(t('إنهاء المحادثة','Close conversation'),`<p>${t('تبقى الرسائل محفوظة، ويمكن بعدها فتح محادثة جديدة.','Messages remain saved. You may open another conversation later.')}</p>${button(t('تأكيد الإغلاق','Confirm close'),'g-confirm-close','primary',`data-id="${id}"`)}`);return}
     if(act==='g-confirm-close'){await S.service('close',{id});modal.close()}
@@ -2325,7 +2400,6 @@ window.MoyasserGulf = function(ctx) {
       if(form.id==='g-reply')data.id=form.dataset.id;
       const h=await S.service(form.id==='g-open'?'open':'reply',data);go('thread/'+h.ticket);return
     }
-    if(form.id==='g-ref'){await S.service('refer',data);render();toast(t('تم ربط الدعوة.','Invitation linked.'));return}
     const cur=D.currency(data.market);
     if(form.id==='g-flow'){
       const {headers,rows}=forecast(data);
@@ -2347,7 +2421,7 @@ window.MoyasserGulf = function(ctx) {
       document.getElementById('g-compare-out').innerHTML=result.map((r,i)=>`<div class="g-offer"><b>${t('العرض ','Offer ')+ (i+1)}</b>${row(t('المبلغ بعد الرسوم','After fees'),money(r.net,cur))}${row(t('إجمالي الدفعات والرسوم','Payments with fees'),money(r.total,cur))}${row(t('التكلفة فوق مبلغ التمويل','Cost above principal'),money(r.total-r.amount,cur))}</div>`).join('');return
     }
   }
-  return {page,dashboard,explorer,installer,intro,limits,reportTools,inquiry,inquiryLabel,loginTarget,change,action,submit,reset,cancelLogin:()=>{pending=''}};
+  return {progress,page,dashboard,explorer,installer,intro,limits,reportTools,inquiry,inquiryLabel,loginTarget,change,action,submit,reset,cancelLogin:()=>{pending=''}};
 };
 </script>
 <script>"use strict";
@@ -3316,8 +3390,158 @@ function summary(d){
 };
 </script>
 <script>"use strict";
+window.MoyasserRewards=function({G,S,t,e,icon,link,toast,btn,send,check,sel,field,form,row,box,empty,dt,fmt,amount,toolbar,v}){
+ const routes=['member','wallet','reward-review'];
+ const methods={bank:['تحويل بنكي','Bank transfer'],al_ansari:['استلام من الأنصاري للصرافة','Al Ansari Exchange pickup']};
+ const states={
+   joined:['بانتظار أول اشتراك','Awaiting first subscription'],review:['قيد المراجعة','Under review'],
+   available:['متاح للسحب','Available'],reserved:['محجوز للسحب','Reserved'],paid:['تم الصرف','Paid'],
+   void:['ملغاة','Voided'],pending:['قيد المعالجة','Processing'],cancelled:['أُلغي الطلب','Cancelled'],
+   reversed:['أُلغي بعد ردّ الدفعة','Reversed after refund'],declined:['لم يُعتمد الطلب','Declined']
+ };
+ const titles={member:['دعواتي ومكافآتي','Invites & rewards'],wallet:['محفظتي','My wallet'],'reward-review':['مكافآت الدعوات والسحوبات','Rewards & withdrawals']};
+ const money=fils=>amount(fils/100);
+ const methodsGrid=()=>sel(t('طريقة الاستلام','Payout method'),'method',methods,'',t('اختر طريقة الاستلام','Choose a method'));
+ const url=code=>'https://adelraslan26-spec.github.io/moyasser-return/app/?v=75&invite='+encodeURIComponent(code)+'#signup';
+ const invitation=()=>t('دعوة للانضمام إلى مُيَسِّر. اعرض احتياجك للتمويل أو اكتشف مشاريع جديدة.','Join me on moyasser to share a financing request or discover projects.');
+ const draw=path=>`<svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
+ const pict={
+   share:draw('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.5 10.5 7-4m0 11-7-4"/>'),
+   copy:draw('<rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/>'),
+   wa:draw('<path d="M6.3 19.6 2 21l1.3-4.5a9.4 9.4 0 1 1 3 3.1Z"/><path d="M8 7c-3 3 5.8 12 9 8l-3-2-1 1c-1.6-.6-2.7-1.9-3.3-3.3L11 10 9 7Z"/>'),
+   fb:draw('<circle cx="12" cy="12" r="10"/><path d="M12 22v-12q0-4 4-3M9 12h6"/>')
+ };
+ const gift=()=>`<svg class="mw-art" viewBox="0 0 176 158" aria-hidden="true"><defs><linearGradient id="mwfoil" x2="1" y2="1"><stop stop-color="#fff1cd"/><stop offset=".53" stop-color="#e7bf76"/><stop offset="1" stop-color="#9d7034"/></linearGradient><linearGradient id="mwbox" x2=".85" y2="1"><stop stop-color="#2f8884"/><stop offset="1" stop-color="#085153"/></linearGradient></defs>
+ <g fill="none" stroke="#ecdaac" opacity=".28"><circle cx="88" cy="81" r="65"/><circle cx="88" cy="81" r="73" stroke-dasharray="2 4"/></g>
+ <g transform="rotate(-10 88 80)" stroke="#fceacc" stroke-linejoin="round" stroke-width="1.35">
+ <path d="M87 51C36 55 46 9 67 26Q79 34 87 51C89 5 131 20 118 38Q111 48 87 51Z" stroke="url(#mwfoil)" fill="none" stroke-width="7"/>
+ <path d="m41 68 94-4-1 51-49 22-43-21Z" fill="url(#mwbox)"/><path d="m85 87 50-21-1 49-49 22Z" fill="#054548"/>
+ <path d="M34 57 88 40l54 16-1 18-56 22-50-22Z" fill="#267775"/><path d="m34 57 51 17 57-18-54-16Z" fill="#62a49b"/><path d="M85 74v22l56-22 1-18Z" fill="#0d5b5b"/>
+ <path d="m54 50 54 17v60l13-6V63L67 46Zm70 0L65 68v59l-12-6V64l55-18Z" fill="url(#mwfoil)" stroke="none"/></g>
+ <path d="M140 18l3 9 9 3-9 3-3 9-3-9-9-3 9-3ZM21 83l2 7 7 2-7 2-2 7-2-7-7-2 7-2Zm122 33 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#f4d798"/></svg>`;
+ async function share(action,d){
+   const href=url(d.code);
+   if(action==='share-invite'&&navigator.share){
+    try{await navigator.share({title:t('دعوة مُيَسِّر','Moyasser invitation'),text:invitation(),url:href});return}
+    catch(err){if(err.name==='AbortError')return}
+   }
+   try{await navigator.clipboard.writeText(href);toast(t('تم نسخ رابط الدعوة','Invitation link copied'))}
+   catch{
+     const el=document.getElementById('mw-link');
+     if(el?.value===href){el.hidden=false;el.focus();el.select();toast(t('الرابط محدّد للنسخ','Link selected for copying'))}
+   }
+ }
+ const nav=(tabs,current,cls='')=>`<nav class="mw-tabs ${cls}" aria-label="${t('أقسام المكافآت','Reward sections')}">${tabs.map(([id,label])=>`<a role="link" tabindex="0" data-route="${id}" ${id===current?'aria-current="page"':''}>${label}</a>`).join('')}</nav>`;
+ const stat=(label,x,id)=>`<div data-mw="${id}"><span>${label}</span><strong>${x}</strong></div>`;
+ const outreach=(label,href,ic)=>`<a class="button outline" rel="noreferrer noopener" target="_blank" href="${e(href)}">${ic}${label}</a>`;
+ function invites(d){
+   const href=url(d.code),msg=encodeURIComponent(invitation()+'\n'+href);
+   const linkForm=d.canLink?`<details class="mw-drawer"><summary>${t('لديك رمز دعوة؟','Have an invitation code?')}</summary>${form('w-link',field(t('رمز الدعوة','Invitation code'),'code','','required maxlength="12" pattern="[a-fA-F0-9]{12}" autocapitalize="characters" autocomplete="off" spellcheck="false"')+`<small>${t('يمكن ربط حسابك بصديق واحد قبل أول اشتراك.','Link to one friend only, before your first subscription.')}</small>`+send(t('ربط الدعوة','Link invitation')))}</details>`:d.linked?`<p class="mw-ok">${icon('verified')}${t('حسابك مرتبط بدعوة صديق.','You joined through a friend’s invitation.')}</p>`:'';
+   return `<div class="mw-columns"><div class="mw-stack">
+     <section class="mw-ticket">
+      <div><span>${t('مكافأتك عن كل صديق','Per friend')}</span><h2>${amount(50)}</h2>
+      <p>${t('شارك رابطك. مع أول اشتراك شهري مدفوع لكل صديق جديد، تُضاف المكافأة إلى محفظتك قيد المراجعة.','Share your link. Each new friend’s first paid monthly subscription adds a reward to your wallet for review.')}</p></div>${gift()}
+     </section>
+     ${box(t('دعوة صديق','Invite a friend'),`<div class="mw-code"><span>${t('رمز دعوتي','My invitation code')}</span><bdi>${e(d.code)}</bdi></div>
+       <div class="mw-share">${btn(pict.share+t('مشاركة الرابط','Share link'),'share-invite','primary')}${btn(pict.copy+t('نسخ الرابط','Copy link'),'copy-invite')}${outreach(t('واتساب','WhatsApp'),'https://wa.me/?text='+msg,pict.wa)}${outreach(t('فيسبوك','Facebook'),'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(href),pict.fb)}</div>
+       <input id="mw-link" dir="ltr" type="text" hidden readonly value="${e(href)}" aria-label="${t('رابط دعوتي','My invitation link')}">`)}
+    </div><div class="mw-stack">
+      ${box(t('حصيلة الدعوات','Invitation summary'),`<div class="mw-stats">
+       ${stat(t('سجّلوا بدعوتي','Joined'),fmt(d.joined),'joined')}
+       ${stat(t('دفعوا أول اشتراك','Paid subscriptions'),fmt(d.subscribed),'subscribed')}
+       ${stat(t('قيد المراجعة','In review'),money(d.review),'review')}
+       ${stat(t('متاح للسحب','Available'),money(d.available),'available')}
+      </div>${link(t('فتح محفظتي','Open my wallet'),'#wallet','soft full','wallet')}`)}
+      ${box(t('متى أستلم المكافأة؟','When can I withdraw?'),`<ol class="mw-steps">
+       <li>${t('يسجّل الصديق برابطك أو يضيف رمزك إلى حسابه الجديد.','A friend signs up with your link or enters your code.')}</li>
+       <li>${t('يدفع أول اشتراك شهري بقيمة 199 أو 499 أو 699 درهماً.','They pay for their first monthly plan at AED 199, 499 or 699.')}</li>
+       <li>${t('بعد اعتماد المكافأة، اطلب سحب الرصيد من محفظتك.','Once approved, request a withdrawal from your wallet.')}</li></ol>
+       <small>${t('مكافأة واحدة لكل صديق، دون حد لعدد الأصدقاء. لا تشمل التجديد أو الخدمات الخاصة، وتُلغى عند ردّ الدفعة.','One reward per friend, with no referral limit. Renewals and private services are excluded. Refunds cancel eligibility.')}</small>`)}
+      ${linkForm}
+    </div></div>`;
+ }
+ function balance(d){
+   const take=d.available>0?`<details class="mw-drawer mw-withdraw"><summary>${t('طلب سحب الرصيد','Request withdrawal')}</summary>${form('w-request',methodsGrid()+check(t('أوافق على حجز كامل الرصيد المتاح لحين مراجعة طلب السحب','Reserve all available funds during review')+' · '+money(d.available),'confirm')+send(t('إرسال طلب السحب','Submit request')),'data-key="'+crypto.randomUUID()+'"')}</details>`:`<p>${t('يمكن طلب السحب عند توفّر رصيد معتمد.','Request a withdrawal once a reward is approved.')}</p>`;
+   return `<div class="mw-balance">
+     <section class="mw-ticket mw-cash"><div><span>${icon('wallet')}${t('الرصيد المتاح للسحب','Available balance')}</span><h2 data-mw="available">${money(d.available)}</h2>${take}</div></section>
+     <div class="mw-stats">${stat(t('قيد المراجعة','Under review'),money(d.review),'review')}${stat(t('محجوز للسحب','Reserved'),money(d.reserved),'reserved')}${stat(t('تم صرفه','Paid out'),money(d.paid),'paid')}${stat(t('مكافآت ملغاة','Voided'),money(d.void),'void')}</div>
+    </div>`;
+ }
+const attributes=x=>`data-id="${e(x.id)}" data-amount="${x.amount}"`;
+ const decision=(op,x,title,consent,extra='',style='primary')=>`<details class="mw-drawer"><summary>${title}</summary>${form('w-'+op,extra+check(consent,'confirm')+send(title,style),attributes(x))}</details>`;
+ function actions(x,admin){
+   if(admin&&x.own&&['pending','review'].includes(x.state))return `<small>${t('لا يمكنك اعتماد طلبك الشخصي.','You cannot approve your own request.')}</small>`;
+   if(admin&&x.state==='review'){
+     return decision('approve',x,t('اعتماد المكافأة','Approve reward'),t('راجعت الاشتراك وتحقّقت من الاستحقاق.','I have verified payment and eligibility.'))+
+       decision('reject',x,t('رفض المكافأة','Reject reward'),t('أؤكّد رفض المكافأة وإلغاء قيمتها.','I confirm this reward is ineligible.'),'','outline');
+   }
+   if(x.state!=='pending')return '';
+   if(!admin)return decision('cancel',x,t('إلغاء طلب السحب','Cancel request'),t('أوافق على إلغاء الطلب وإعادة المبلغ إلى الرصيد المتاح.','Return these funds to my available balance.'),'','outline');
+   return decision('pay',x,t('تسجيل صرف منفّذ','Record completed transfer'),t('تحققت من إتمام الصرف للمستفيد بالمبلغ المحدد. هذا التسجيل لا ينفذ تحويلاً.','I verified the recipient and completed payout. Saving this record does not transfer funds.'),
+    field(t('مرجع التحويل المنفّذ','Completed transfer reference'),'reference','','autocomplete="off" maxlength="64" minlength="4" pattern="[A-Za-z0-9][A-Za-z0-9._\\x2f\\x2d]{3,63}"'))+
+    decision('decline',x,t('إرجاع الرصيد','Return balance'),t('لم يتم الصرف. أعيد المبلغ إلى محفظة العضو.','No payout occurred. Return this amount to the member.'),'','outline');
+ }
+ function history(ctx,d,admin,payout){
+   const entries=d.items.slice(0,20);
+   const list=entries.length?`<div class="mw-history">${entries.map(x=>{
+     const reference=(x.ref||x.id).slice(0,8).toUpperCase();
+     const label=payout?v(methods,x.method):t('دعوة','Invitation');
+     const tone=['available','paid'].includes(x.state)?'good':['review','pending','reserved'].includes(x.state)?'warn':'dim';
+     return `<article class="mw-event" data-state="${e(x.state)}">
+      ${admin?`<div class="mw-customer"><bdi>${e(x.name)}</bdi><bdi>${e(x.code)}</bdi></div>`:''}
+      <div class="mw-title"><b>${label} · <bdi>#${e(reference)}</bdi></b>${x.amount?`<strong>${money(x.amount)}</strong>`:''}</div>
+      <div class="mw-title"><small>${dt(x.at)}</small><span class="mx-tag ${tone}">${v(states,x.state)}</span></div>
+      ${x.finished?`<small>${t('تاريخ القرار','Resolved')} · ${dt(x.finished)}</small>`:''}
+      ${admin&&(x.source||x.reference)?`<small>${t('مرجع العملية','Transaction')} · <bdi>${e(x.source||x.reference)}</bdi></small>`:''}
+      ${x.reversed?`<small>${t('استُردّت دفعة الاشتراك','Subscription refunded')}</small>`:''}
+      ${actions(x,admin)}</article>`;
+   }).join('')}</div>`:empty(payout?'wallet':'layers',admin?t('لا توجد سجلات هنا','No entries here'):payout?t('لا توجد طلبات سحب بعد','No withdrawals yet'):t('لا توجد دعوات مرتبطة بعد','No linked invitations yet'),admin?'':payout?t('ستظهر طلباتك وحالة كل طلب هنا.','Track each withdrawal here.'):t('عندما يسجّل صديق، تظهر دعوته هنا برقم خاص.','When a friend joins, a private reference appears here.'),admin||payout?'':link(t('دعوة صديق','Invite a friend'),'#member','soft'));
+   const pages=(ctx.offset||d.items.length>20)?row(ctx.offset?btn(t('السابق','Previous'),'page','outline','data-step="-20"'):'',`<b>${fmt(1+ctx.offset/20)}</b>`,d.items.length>20?btn(t('التالي','Next'),'page','outline','data-step="20"'):''):'';
+   return list+pages;
+ }
+ const auditKey=ctx=>['requests','history','archive'].includes(ctx.id)?ctx.id:'queue';
+ function load(ctx){
+   const offset=ctx.offset;
+   if(ctx.page==='reward-review')return S.wallet('audit',{view:auditKey(ctx),offset});
+   if(ctx.page==='wallet')return S.wallet(ctx.id==='requests'?'payouts':'credits',{offset});
+   return S.wallet('home');
+ }
+ function view(ctx,d){
+   const admin=ctx.page==='reward-review',points=ctx.page==='member'&&ctx.id==='points';
+   const header=`<div class="mw-wrap">${admin?toolbar('control',t('العودة للإدارة','Management')):toolbar()}<h1 id="page-title" tabindex="-1">${v(titles,ctx.page)}</h1>`;
+   if(admin){
+     const key=auditKey(ctx),tabs=[['reward-review',t('مكافآت للمراجعة','Review')+' · '+fmt(d.waiting)],['reward-review/requests',t('طلبات السحب','Requests')+' · '+fmt(d.pending)],['reward-review/archive',t('سجل المكافآت','Rewards')],['reward-review/history',t('سجل الصرف','Payouts')]];
+     return header+nav(tabs,'reward-review'+(key==='queue'?'':'/'+key),'mw-admin')+box('',history(ctx,d,true,['requests','history'].includes(key)))+'</div>';
+   }
+   if(S.state.hub)S.state.hub.member={code:d.code,linked:d.linked,courses:d.courses,invites:d.joined};
+   const tabs=nav([['member',t('دعواتي','Invites')],['wallet',t('محفظتي','Wallet')],['member/points',t('نقاطي','Points')]],points?'member/points':ctx.page);
+   if(ctx.page==='member')return header+tabs+(points?G.progress():invites(d))+'</div>';
+   const payout=ctx.id==='requests';
+   return header+tabs+balance(d)+box('',nav([['wallet',t('سجل المكافآت','Rewards')],['wallet/requests',t('طلبات السحب','Withdrawals')]],payout?'wallet/requests':'wallet','mw-log')+history(ctx,d,false,payout))+'</div>';
+ }
+ async function save(f,ctx,op,d){
+   if(op==='link'){
+     await S.wallet('link',{code:d.code.trim().toUpperCase(),automatic:false});
+     toast(t('تم ربط الدعوة','Invitation linked'));return;
+   }
+   const confirm=d.confirm==='on';
+   if(op==='request'){
+     await S.wallet('request',{method:d.method,amount:ctx.data.available,key:f.dataset.key,confirm});
+     toast(t('وصل طلب السحب إلى الإدارة','Withdrawal submitted'));
+     return ctx.id==='requests'?'':'wallet/requests';
+   }
+   const id=f.dataset.id;
+   if(['approve','reject'].includes(op))await S.wallet('review',{id,action:op,confirm});
+   else if(['decline','cancel','pay'].includes(op))await S.wallet(op,{id,amount:Number(f.dataset.amount),confirm,reference:d.reference?.trim()});
+   else throw Error('bad_input');
+   toast(op==='cancel'?t('أُعيد المبلغ إلى رصيدك المتاح','Funds returned to your available balance'):t('تم حفظ القرار','Decision recorded'));
+ }
+ return {routes,view,load,save,share};
+};
+</script>
+<script>"use strict";
 // Each response is bound to the current account. Server permissions are checked on every operation.
-window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,toast,notice,downloadBlob,language}){
+window.MoyasserFinance=function({S,D,G,providers,docNames,t,icon,e,go,render,link,toast,notice,downloadBlob,language}){
  const routes=['contact-card','desk','funding','capital','institutions','control','partners','track','myoffers'];
  const portals={applicant:'desk',investor:'capital',institution:'institutions',owner:'control'};
  const icons={applicant:'briefcase',investor:'wallet',institution:'building',owner:'grid'};
@@ -3365,11 +3589,12 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
  const contact=window.MoyasserContact({S,t,e,icon,link,toast,send,check,form,row,box,toolbar,dt,headline});
  const board=window.MoyasserMarket({S,contact,t,e,icon,link,toast,btn,send,check,sel,field,num,area,form,row,grid,box,empty,headline,facts,dt,fmt,amount,days,toolbar,v,products,regions});
  const verification=window.MoyasserProof({S,t,e,icon,go,link,toast,btn,send,check,sel,field,area,form,row,grid,box,empty,headline,facts,dt,today,fmt,toolbar,v,people,pager});
- routes.push(...growth.routes,...board.routes,...verification.routes);
+ const rewards=window.MoyasserRewards({G,S,t,e,icon,link,toast,btn,send,check,sel,field,form,row,box,empty,dt,fmt,amount,toolbar,v});
+ routes.push(...rewards.routes,...growth.routes,...board.routes,...verification.routes);
  const official=()=>'<span class="vx-badge">'+icon('verified')+t('حساب موثّق','Verified account')+'</span>';
  const isExtra=page=>growth.routes.includes(page);
  const snapshot=(o)=>JSON.stringify(o,(k,x)=>k==='now'?undefined:x);
- const modeFor=page=>page==='control'||page==='verifications'||page==='verify-review'||page==='moderate'||page==='partners'?'owner':page==='capital'?'investor':page==='institutions'?'institution':'applicant';
+ const modeFor=page=>page==='reward-review'||page==='control'||page==='verifications'||page==='verify-review'||page==='moderate'||page==='partners'?'owner':page==='capital'?'investor':page==='institutions'?'institution':'applicant';
  let pick='',lastUser='',home=null,current=null,timer=0,busy=false;
  const rpc=(op,p)=>S.finance(op,p);
  const appPage=()=>document.getElementById('mx-live');
@@ -3406,7 +3631,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
   const extras=[];
   if(home?.owner===true&&S.state.user)extras.push(['control','grid',['الإدارة','Management']]);
   if(home?.seat)extras.push(home.seat.kind==='investor'?['capital','wallet',['ملف المموّل','Funder workspace']]:['institutions','building',['صندوق الجهة','Institution inbox']]);
-  return [...primary,...extras,['dashboard','briefcase',['أدوات الأعمال','Business tools']],['directory','building',['دليل جهات التمويل','Provider directory']],['member','user',['دعواتي ومكافآتي','Invites & rewards']],['support','headset',['الدعم والمساعدة','Help & support']]];
+  return [...primary,...extras,['dashboard','briefcase',['أدوات الأعمال','Business tools']],['directory','building',['دليل جهات التمويل','Provider directory']],['member','wallet',['دعواتي ومكافآتي','Invites & rewards']],['support','headset',['الدعم والمساعدة','Help & support']]];
  }
  function leave(){clearTimeout(timer);board.stop();contact.clear();current=null;if(lastUser!==S.state.user?.id){home=null;primed=false;landing='market';lastUser=S.state.user?.id||''}}
  function reset(){leave();home=null;pick='';lastUser='';landing='market';primed=false}
@@ -3417,6 +3642,10 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
  function error(err){
   return ({
    ...verification.errors(),
+   payment_reference:t('أدخل مرجع التحويل الصحيح.','Enter the transfer reference.'),
+   invalid_invite:t('استخدم رمز دعوة صحيحاً من حساب أقدم غير حسابك قبل أول اشتراك.','Use a valid code from a different, older account before the first subscription.'),
+   already_referred:t('هذا الحساب مرتبط بدعوة.','An invitation is already linked.'),
+   no_balance:t('لا يوجد حالياً رصيد متاح للسحب.','No funds are available for withdrawal.'),
    contact_quota:t('اكتمل حد العملاء لهذا الشهر. يمكنك إعادة فتح البطاقات المحتسبة التي ما زالت مشاركتها سارية.','Monthly limit reached. You can reopen counted cards while they remain shared.'),
    bad_filters:t('راجع حدود العائد والمدة. يجب أن يكون الحد الأدنى أصغر من الحد الأقصى أو مساوياً له.','Check the return and term. Minimums must not exceed maximums.'),
    contact_locked:t('بيانات التواصل مقفلة. يمكنك متابعة المحادثة هنا.','Contact details are locked. You can keep chatting here.'),
@@ -3473,7 +3702,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
   const quick=owner?row(tagCount(data.registry.waiting,data.registry.approved),link(t('استفسارات العملاء','Customer support'),'#support','outline','headset')):
     client&&(ctx.page==='myoffers'||data.offers||S.state.applications.length)?row(ctx.page==='myoffers'?link(t('كل الطلبات','All requests'),'#desk','outline','folder'):data.offers?link(t('العروض والمقارنة','Compare offers'),'#myoffers','outline','wallet'):'',S.state.applications.length?link(t('طلبات سابقة','Earlier applications'),'#requests','outline','folder'):''):'';
   const rows=data.items.length?`<div class="mx-grid">${data.items.map(c=>caseCard(c,m)).join('')}</div>`:empty(icons[m],data.total?t('لا توجد نتائج','No matches'):client?t('ابدأ بأول طلب تمويل','Start your first request'):t('لا توجد طلبات حالياً','No requests yet'),data.total?t('جرّب تغيير مرشحات البحث.','Try other filters.'):client?t('بعد الإرسال سيظهر هنا رقم الطلب، حالته وآخر رد.','Track the reference, status and latest reply here.'):t('ستظهر الطلبات الموجّهة لهذه المساحة عند وصولها.','New requests will appear here as they arrive.'),'');
-  return header+(owner?row(link(t('توثيق الحسابات','Account verification')+(home.verificationWaiting?' · '+fmt(home.verificationWaiting):''),'#verifications','primary','verified'),link(t('مراجعة المنشورات','Review member posts'),'#moderate','primary','layers')):'')+summary+growth.summary(m,data.extra,home)+quick+`<div class="mx-split"><h2>${owner?t('صندوق المراجعة','Review inbox'):t('سجل الطلبات','Request history')} · ${fmt(data.matches)}</h2>${toolbar()}</div>`+(data.total?filterPanel(ctx):'')+rows+pager(ctx,ctx.offset+30<data.matches);
+  return header+(owner?row(link(t('توثيق الحسابات','Account verification')+(home.verificationWaiting?' · '+fmt(home.verificationWaiting):''),'#verifications','primary','verified'),link(t('مراجعة المنشورات','Review member posts'),'#moderate','primary','layers'),link(t('مكافآت الدعوات والسحوبات','Rewards & withdrawals'),'#reward-review','primary','wallet')):'')+summary+growth.summary(m,data.extra,home)+quick+`<div class="mx-split"><h2>${owner?t('صندوق المراجعة','Review inbox'):t('سجل الطلبات','Request history')} · ${fmt(data.matches)}</h2>${toolbar()}</div>`+(data.total?filterPanel(ctx):'')+rows+pager(ctx,ctx.offset+30<data.matches);
  }
 
 
@@ -3648,6 +3877,9 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
       data=await contact.load(ctx);if(!relevant())return;html=contact.view(data);
       data={id:data.id,persona:data.persona};
     }
+    else if(rewards.routes.includes(ctx.page)){
+      data=await rewards.load(ctx);if(!relevant())return;html=rewards.view(ctx,data);
+    }
     else if(verification.routes.includes(ctx.page)){
       data=await verification.load(ctx);if(!relevant())return;
       html=verification.view(ctx,data);
@@ -3721,6 +3953,12 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
      }
      await load(ctx);return;
    }
+   if(op.startsWith('w-')){
+     const path=await rewards.save(f,ctx,op.slice(2),d,clicked);
+     if(current!==ctx)return;
+     if(path)go(path);else {ctx.offset=0;await load(ctx)}
+     return;
+   }
    if(op.startsWith('b-')){
      const path=await board.save(f,ctx,op.slice(2),d,clicked);
      if(current!==ctx||path===false)return;
@@ -3779,6 +4017,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
      return;
    }
    if(action==='page'){ctx.offset=Math.max(0,ctx.offset+Number(b.dataset.step));await load(ctx)}
+   if(['share-invite','copy-invite'].includes(action)&&ctx.page==='member'&&ctx.data){await rewards.share(action,ctx.data);return}
    if(action==='print-analysis'&&ctx.page==='listing'&&ctx.data?.plan===699){window.print();return}
    if(action==='restore-watch'&&ctx.data?.watch){ctx.filters={...ctx.data.watch};ctx.offset=0;await load(ctx);const el=appPage().querySelector('[data-f5-form=b-filter] details');if(el){el.open=true;el.scrollIntoView({block:'nearest'})}return}
    if(action==='clear'){ctx.filters={};ctx.offset=0;await load(ctx)}
@@ -4076,6 +4315,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
     try{
       const guestAssessment=!!S.state.assessment.completed;
       await S.googleLogin(loginController.signal);
+      await acceptInvitation(S.state.user?.firstLogin);
       form.reset();
       go(await F.login(G.loginTarget(guestAssessment)),{replace:true});
     }catch(err){
@@ -4112,6 +4352,26 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
         </section>
       </div>`;
   }
+  // An invitation is accepted only on new-account creation in this tab.
+  const referralCode=()=>{const x=new URLSearchParams(location.search).get('invite');return /^[a-f0-9]{12}$/i.test(x||'')?x.toUpperCase():''};
+  function clearInvite(){
+    if(!referralCode())return;
+    const u=new URL(location.href);u.searchParams.delete('invite');
+    try{history.replaceState(history.state,'',u.href)}catch{}
+  }
+  async function acceptInvitation(created){
+    const code=referralCode();if(!code)return;
+    clearInvite();if(!created||S.state.hub?.member?.linked)return;
+    try{
+      const info=await S.wallet('link',{code,automatic:true});
+      if(info.linked){
+        if(S.state.hub?.member)S.state.hub.member.linked=true;
+        toast(t('تم ربط الدعوة بحسابك.','Invitation linked to your account.'));
+      }
+    }catch{
+      showModal(t('تم إنشاء الحساب','Account created'),`<p>${t('تعذّر ربط الدعوة تلقائياً. يمكنك إدخال هذا الرمز في «دعواتي ومكافآتي».','Link this code manually under Invites & rewards.')}</p><bdi>${e(code)}</bdi>`);
+    }
+  }
   // Entry pages share the same sign-in and account creation controls.
   function authPage(signup){
     const heading=signup?t('إنشاء حساب','Create account'):t('تسجيل الدخول','Sign in');
@@ -4135,6 +4395,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
            <div class="auth-alt"><span>${signup?t('لديك حساب؟','Already registered?'):t('جديد هنا؟','New here?')}</span><a role="link" tabindex="0" data-route="${signup?'auth':'signup'}">${next}</a></div>
           </div>
           ${G.inquiryLabel()?`<p class="m-entry-intent">${t('متابعة التواصل بشأن','Continue your enquiry about')} · ${e(G.inquiryLabel())}</p>`:''}
+          ${referralCode()?`<div class="mw-invite"><span>${t('دعوة لحساب جديد','New account invitation')} · <bdi>${e(referralCode())}</bdi></span>${button(t('إزالة','Remove'),'drop-invite','ghost small')}</div>`:''}
           ${F.accountType()}<form id="auth-form" data-mode="${signup?'signup':'login'}">
             <div class="field-grid">
               ${signup?`<label class="span-2">${t('الاسم الكامل','Full name')}<span class="m-field">${icon('user')}<input type="text" name="display_name" placeholder="${t('الاسم الكامل','Full name')}" required minlength="2" maxlength="100" autocomplete="name" dir="auto"></span></label>`:''}
@@ -4161,6 +4422,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
       [t('المتابعة والحقوق','Follow-up and data requests'),t('يظهر الحجز والإلغاء في محادثتك مع الإدارة. يُحتسب آخر تقييم للخدمة لكل حساب في المؤشرات الإجمالية. للتصحيح أو طلب حذف البيانات، افتح الدعم والمساعدة واختر موضوع الرسالة. يتولّى الفريق مراجعة الطلب.','Your chat with management shows bookings and cancellations. The latest service rating per account is counted in aggregate metrics. To request correction or deletion, choose the relevant topic in the Help centre for team review.')],
       [t('منشورات الأعضاء','Member posts'),t('بموافقتك يظهر النص الذي تكتبه والمبالغ والمدة والفئة للأعضاء بمعرّف مستعار ثابت. لا تكتب بيانات شخصية أو معلومات سرية. يمكن للإدارة مراجعة الفئة والبلاغات. إغلاق المنشور يوقف ظهوره والتواصل المرتبط به، مع بقاء سجل المحادثة لدى الطرفين. تبقى المرفقات خاصة. يمكنك إظهار شارة تأكيد البريد على طلبك دون كشف عنوانه.','With your consent, members see your text, amount, term and category under a stable alias. Avoid personal or confidential data. Management can review categories and reports. Closing unlists a post and ends related introductions. Participants retain history. Attachments stay private. You can display a verified email badge without sharing the address.')],
       [t('طلبات التمويل الجديدة','Funding requests'),t('المراجعة الداخلية خاصة بفريق مُيَسِّر. لا تنتقل بياناتك إلى جهة تختارها كتفضيل. الطلب المباشر وملفاته يخصان الجهة التي تحدّدها عند الإرسال. إذا اخترت مشاركة الملخّص، نعرض للمموّلين المعتمدين نوع صاحب الطلب والإمارة والغرض المصنّف والمبلغ والمدة وقيمة الفاتورة إن وجدت ورقم متابعة مستعار فقط. المحادثة مرتبطة بعرض واحد. سحب الطلب يوقف إتاحة المرفقات ولا يحذف السجل أو النسخ التي سبق تنزيلها.','Internal review stays with moyasser. A preferred provider does not receive data. Direct applications and their attachments go only to the selected partner. If you share a summary, approved funders see only applicant type, emirate, category, amount, term, invoice amount if applicable and a reference. Messages are private to each offer. Withdrawal ends recipient file access but does not erase history or previous downloads.')],
+      [t('الدعوات والمحفظة','Invitations and wallet'),t('نحفظ رمز الدعوة وحالة التسجيل والمكافأة وطلبات السحب وطريقة الاستلام ومرجع الصرف. تراجع الإدارة السجلات للتحقق من الاستحقاق. يرى صاحب الدعوة حالة المكافأة دون اسم الصديق أو بيانات تواصله. تنتقل الدعوة إلى خدمة المشاركة التي تختارها.','We store the invitation code, registration and reward status, withdrawal requests, chosen method and transfer reference for review by the operator. The inviter can track rewards without seeing the friend’s identity or contact details. The sharing service you choose receives the invitation.')],
       [t('الدعم والمساعدة والعضوية','Enquiries and membership'),t('تصل رسائل الخدمات والدولة المختارة إلى مسؤول مُيَسِّر لمتابعتها. عند استخدام الأكاديمية أو العضوية نحفظ الإنجاز ورمز الدعوة وربط الإحالة لحسابك. لا نعرض للمدعوّين أسماء أصحاب الرموز أو بياناتهم، ولا نرسل دعوات تلقائياً.','Service messages and selected country go to the operator for follow-up. Academy progress, a membership code and any referral link are kept with your account. No invitee details are shared or invitations sent automatically.')],
       [t('معلومات الحساب','Account information'),t('يستخدم مُيَسِّر بريدك الإلكتروني لتسجيل الدخول ويحفظ بيانات الشركة والتقييم والمرفقات والتقارير في حسابك على خادم في مومباي بالهند. تُستخدم بيانات الاتصال الواردة في ملف الشركة لمتابعة طلباتها.','moyasser uses your email address to sign in. Company details, assessments, uploaded documents and reports are stored under your account in Mumbai, India. Your company contact information is used to follow up on requests.')],
       [t('مراجعة الطلب','Request review'),t('عند تقديم طلب مراجعة، يطّلع فريق الوساطة المخوّل على معلومات الطلب ومرفقاته ومراسلاته. يمكنك الاطلاع على الجهات التي وافقت على مشاركتها ضمن الطلب.','When you submit a request, authorised staff can review the information, attachments and messages for that request. The request shows which providers you approved for sharing.')],
@@ -4168,6 +4430,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
     ]:[
       [t('المواعيد والمزايا','Appointments and rewards'),t('الجلسة الكتابية متابعة تنظيمية بحسب المواعيد المتاحة. يمكن إلغاؤها قبل البدء. نماذج العضوية وسجل الدروس أدوات تعليمية بلا قيمة مالية أو اعتماد مهني.','Chat sessions cover administrative follow-up when available. Cancel before the start. Membership templates and learning records are educational resources with no monetary value or professional accreditation.')],
       [t('التواصل بين الأعضاء','Member introductions'),t('المنشورات من الأعضاء. الفئة تقدير من طالب التمويل، ومراجعتها لا تثبت الأرباح أو الجدارة الائتمانية. التواصل لا ينشئ اتفاقاً. لا تحوّل أموالاً ولا تشارك بيانات مصرفية أو رموز تحقق. شارة «بريد موثّق» تخصّ البريد الإلكتروني فقط. شارة «حساب موثّق» تدل على مراجعة الإدارة للهوية والرخصة للشركات.','Posts are member statements. Categories are applicant estimates. Review does not validate profits or credit. An introduction is not an agreement. Never send funds, bank details or verification codes. The verified email badge applies only to the email address. The verified account badge indicates a manual ID review and, for a company, a trade licence review.')],
+      [t('مكافآت الدعوات','Referral rewards'),t('يحصل صاحب الدعوة على 50 درهماً مرة واحدة لكل صديق جديد بعد ربط الدعوة وسداد أول اشتراك شهري مؤهل واعتماد المكافأة. لا تشمل المكافآت التجديد أو الخدمات الخاصة. يلغى الاستحقاق عند رد الدفعة. يحجز طلب السحب كامل الرصيد المتاح لحين البت فيه.','An inviter earns AED 50 once per new friend after linking the invitation, payment of the first qualifying monthly subscription and approval. Renewals and private services are excluded. A refund invalidates eligibility. Withdrawal requests reserve all available funds until resolved.')],
       [t('التقييم والتقرير','Assessment and report'),t('يقارن مُيَسِّر معلومات الشركة بشروط التمويل المتاحة في الدليل. يعتمد قرار التمويل وشروطه النهائية على دراسة الجهة المموّلة.','moyasser compares company details with available criteria. Financing decisions and final terms depend on each provider’s review.')],
       [t('التقديم','Submission'),t('قدّم بيانات صحيحة ومستندات تخص شركتك وتملك صلاحية مشاركتها. يبدأ الطلب بمراجعة داخلية، وأي مشاركة خارجية تقتصر على الجهات التي اخترتها ووافقت عليها.','Provide accurate information and documents you can share on behalf of your company. Review starts internally. Any external sharing is limited to the providers you select and authorise.')],
       [t('الرسوم والعروض','Fees and offers'),t('النشر والمحادثة داخل التطبيق مجانيان خلال الفترة التعريفية. اختيار الباقة لا يُسجّل دفعة ولا يفتح بيانات التواصل. لا يترتّب على الاستفسار أي رسوم. اختيار عرض يسجّل رغبتك في المتابعة، ويتطلب التعاقد إجراءات مستقلة مع الجهة المموّلة.','Posting and in-app chat are free during the introductory period. Choosing a plan does not record payment or unlock contact details. Enquiries are free. Choosing an offer indicates interest. A contract requires separate steps with the provider.')]
@@ -4238,7 +4501,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
       case 'company':content=companyPage();break;
       case 'documents':content=documentsPage();break;
       case 'checkout':case 'plans':case 'academy':case 'business':case 'tools':case 'contact':case 'insights':
-      case 'resume':case 'thread':case 'support':case 'member':content=G.page(route);break;
+      case 'resume':case 'thread':case 'support':content=G.page(route);break;
       case 'reports':content=reportsPage();break;
       case 'report':content=reportPage(route.id);break;
       case 'requests':content=requestsPage();break;
@@ -4313,6 +4576,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
     if(action==='menu'){menuOpen=!menuOpen;const side=document.querySelector('.sidebar');if(side){side.classList.toggle('open',menuOpen);side.inert=!menuOpen;side.setAttribute('aria-hidden',String(!menuOpen));}document.querySelectorAll('[data-action="menu"]').forEach(el=>el.setAttribute('aria-expanded',String(menuOpen)));document.querySelector('.overlay')?.remove();if(menuOpen){const overlay=document.createElement('div');overlay.className='overlay';overlay.dataset.action='menu';document.body.append(overlay);}return;}
     if(action==='back'){back();return}
     if(action==='close-modal'){modal.close();return;}
+    if(action==='drop-invite'&&!busy){clearInvite();target.closest('.mw-invite')?.remove();return}
     if(action==='google-login'){await useGoogle(target);return;}
     if(action==='google-cancel'){loginController?.abort();return;}
     if(action==='toggle-password'){
@@ -4418,6 +4682,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
             if(data.password!==data.confirm)throw new Error('password_mismatch');
             await S.signUp(data.email,data.password,data.display_name.trim());
           }else await S.signIn(data.email,data.password);
+          await acceptInvitation(form.dataset.mode==='signup');
           form.reset();
           go(await F.login(G.loginTarget(guestAssessment)),{replace:true});
           break;
@@ -4452,9 +4717,10 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
     }
   });
   const G=window.MoyasserGulf({D,S,t,e,icon,button,link,title,notice,pill,date,number,money,pair,options,countries,providers,productName,go,render,showModal,modal,toast,assessmentSummary,lenderCard,empty,language,downloadBlob});
-  const F=window.MoyasserFinance({S,D,providers,docNames,t,icon,e,go,render,link,toast,notice,downloadBlob,language});
+  const F=window.MoyasserFinance({S,D,G,providers,docNames,t,icon,e,go,render,link,toast,notice,downloadBlob,language});
   S.init().then(async()=>{
     if(!S.state.user){render();return}
+    clearInvite();
     const [where,choice]=location.hash.slice(1).split('/');
     if(isSignIn(where))G.inquiry(choice);
     const home=await F.login(isSignIn(where)&&G.inquiryLabel()?G.loginTarget():'',isSignIn(where)?choice||'':'');
