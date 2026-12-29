@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-K1M5O4+D7qRKMQUd3sIvpGQfqW5kvy2DvSJUST3hM/I=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-CxZu3i8GxtkFZ9eU08OAxnd0ve+ir68OjtGZPC5YY9A=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-7syJFhx2RiKehWRfhWKQi1Bf8veqmIrZ4lE8TNWuu8g=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-VGsKaDjX/eoo2qG9bLZH9wSBfZKsm4p0zGJ1yZVlPGA=' 'sha256-LmAT3H1JFFPjoFaECGP2Dg2OXuiNiX4Ity6QSPcf7cs=' 'sha256-jaZvRxDRt8EAqX1IZrQDHZ4zrO4ZhmXFt64DJG5WLco=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-dl8LG+IRLSGJVgcjqInnvvvk91oOGJgCRz6/Sk/BayM=' 'sha256-+wbtpxXRmQWos15710Utwut+i8EjMMlCuiLQdHiH25Y=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+  <meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://kfsvtiurhfcxwmsbaoum.supabase.co; script-src 'sha256-BlpYu2Ub5pSWAPAKmw14v1rXU/Vh54P/BF8yP5whGuI=' 'sha256-ZhSltx9ljSyeaaSozEpugEjVqemE4ijwokKLmgyJHVc=' 'sha256-zX6ynf7DzbKGiA84pwyrTvVSOd7A4k8+291Cns8Ndus=' 'sha256-CxZu3i8GxtkFZ9eU08OAxnd0ve+ir68OjtGZPC5YY9A=' 'sha256-nCSbSYc57vJ3VL3u0/0GDY5jxM0u7b/ErApzA+kmotk=' 'sha256-GlyuXOuImM57uUvSvFIMnC5hWKG98+ateF2y9l0NUI8=' 'sha256-JT2FoDzMXxZ7uxB0VjbW0vdvZvK2PhdBzp9042kYirs=' 'sha256-pOwqb8Xa1vcQuedx+/Z/futAg/MLbHPeMjhY1fv/32U=' 'sha256-UDeXHqrhPUovYoEPVkZCOBXTxwbuCIQDDMtqbbunZrg=' 'sha256-hdrr/WWV3K5rlYRQVqxHFrhk7aYYjqwF9cKMT653L6w=' 'sha256-4hGTWcvJEqv7s+sfLPPyhQ/7LY0OkhyPe7jFJfwEax0=' 'sha256-3Uy0fE9/NaC2MNQs25kTyUSWJ1hg1FmgGA6FcO9NiwQ=' 'sha256-z4j7wDs027wrqprvq+bNTbLISZjy0T2jZuGb/APmL1I=' 'sha256-GwB6qEsyobbjDeW+RmomGp+FZdGI9RdfkqfMwaxwtOI=' 'sha256-Xi84iUNFmcHRK2mxifOiC0whALMIyDBk6hYSJMOyZAw='; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#073F43">
   <meta name="description" content="تسجيل الدخول إلى مُيَسِّر لطالبي التمويل والمموّلين وممثلي الجهات، وتقديم الطلبات ومتابعتها.">
@@ -962,6 +962,56 @@ body:has(.g-hero){background:var(--ivory)}
 .cr-priority .button{flex:1 1 200px}
 @media(max-width:800px){.vx-roles{grid-template-columns:1fr 1fr}.cr-lock>div{flex-basis:70%}}
 @media(max-width:530px){.vx-roles{grid-template-columns:minmax(0,1fr)}.cr-lock .button{width:100%}.vx-wrap .bm-switch .button{font-size:13px}.cr-tier .button.ghost{padding:4px;font-size:12px}.cr-tier{gap:2px}.cr-priority .button{min-height:44px}}
+.mi-fields{display:grid;gap:14px;min-width:0;margin:0;padding:16px;border:1px solid #caddd8;border-radius:17px;background:#f7faf9}
+.mi-fields legend{padding:0 8px;color:#0b5454;font-weight:700;font-size:15px}
+.mi-fields .mx-fields{margin:0;min-width:0}
+.mi-tools,.mi-why,.mi-byline,.mi-ready li{display:flex;align-items:center;gap:7px}
+.mi-tools{flex-wrap:wrap;border-radius:14px;background:#eff6f3;padding:5px;gap:5px}
+.mi-tools .button{font-weight:700;font-size:13px;min-height:36px;padding:6px 10px;flex:1 1 auto}
+.mi-tools .button.ghost{color:#095456}
+.mi-tools .button:first-child{background:#fff7e7;color:#674814;border:1px solid #ecdab6}
+.mi-tools svg,.mi-ready svg,.mi-why svg{width:17px;height:17px;flex:none}
+.mi-tools small{padding:4px 10px}
+.mi-note{background:#fffaf0;color:#564628;border:1px solid #ead9b7;padding:17px 20px;border-radius:18px}
+.mi-note p{margin:5px 0 10px;line-height:1.75;font-size:14px}
+.mi-note .mx-form{margin:0}
+.mi-alerts:not([hidden]){background:#0d5759;color:white;padding:2px 6px;border-radius:24px;font:700 12px/1.3 Arial}
+.mi-tools .primary .mi-alerts{background:#ffefa6;color:#403921}
+.mi-meta{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;padding:3px 2px;line-height:1.65}
+.mi-meta>span,.mi-estimate,.mi-report section{display:grid;align-content:start;gap:4px;overflow-wrap:anywhere}
+.mi-meta small{font-size:12px;color:#446361}
+.mi-meta b,.mi-ready summary{font-size:14px;color:#103f41}
+.mi-meta>span:first-child b{color:#09645f;font-size:16px}
+.mi-ready{padding:10px 14px;border:1px solid #d9e8e4;border-radius:13px}
+.mi-ready summary{display:flex;align-items:center;gap:12px;cursor:pointer;font-weight:700}
+.mi-ready summary:after{content:'+'}.mi-ready[open] summary:after{content:'−'}
+.mi-ready progress{flex:1;min-width:36px;height:8px;border:0;accent-color:#116b66;border-radius:8px;background:#ebf1ef}
+.mi-ready progress::-webkit-progress-bar{border-radius:8px;background:#ebf1ef}
+.mi-ready progress::-webkit-progress-value{border-radius:8px;background:#116b66}
+.mi-ready ul,.mi-report ul{margin:9px 0;padding-inline-start:18px;line-height:1.9;font-size:14px}
+.mi-ready li svg{color:#0b6762}
+.mi-why,.mi-byline{color:#176860;font-size:13px}
+.bm-tag.mi-elite{background:#124449;color:#ffe1a0;border:1px solid #e6c589}
+.mi-report section{padding:14px;gap:12px}
+.mi-report h2,.mi-report h3,.mi-report p,.mi-report ul{margin:0}
+.mi-report p,.mi-report small{line-height:1.8}
+.mi-estimate{padding:16px;background:#eff7f4;color:#06494c;border-radius:14px}
+.mi-estimate strong{font-size:24px}
+.bp-funders .bm-price>strong small{font-size:13px;font-weight:400}
+.bp-funders .bm-price.selected>strong small{color:#f1ddb5}
+@media(max-width:600px){
+ .mi-meta{grid-template-columns:1fr 1fr;gap:7px}.mi-meta>span:last-child{grid-column:1/-1;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+ .mi-ready{padding:9px 11px}.mi-ready summary{font-size:13px;gap:7px}
+ .mi-tools .button{font-size:12px;padding:5px 7px;min-height:35px;gap:5px}
+ .mi-note,.mi-fields,.mi-report section{padding:12px}
+}
+@media(max-width:400px){.mi-tools svg{display:none}.mi-tools .button{padding:4px}.mi-fields .mx-fields{grid-template-columns:minmax(0,1fr)}}
+@media print{
+ body:has(.mi-report[open]) *:not(:has(.mi-report[open])):not(.mi-report[open],.mi-report[open] *){display:none!important}
+ body:has(.mi-report[open]) *:has(.mi-report[open]),.mi-report[open]{display:block!important;max-width:none!important;position:static!important;padding:0!important;margin:0!important;box-shadow:none!important;border:0!important}
+ .mi-report[open] summary,.mi-report[open] button{display:none!important}
+ .mi-report section{display:block!important;color:#111}.mi-report section>*{margin:0 0 10pt}
+}
 </style>
   
   
@@ -979,7 +1029,7 @@ body:has(.g-hero){background:var(--ivory)}
 <meta name="referrer" content="no-referrer"><meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="مُيَسِّر">
-  <meta name="moyasser-release" content="b2aa82d5d4db9580">
+  <meta name="moyasser-release" content="99cfdb63e421a8e8">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180"><link rel="manifest" href="./manifest.webmanifest"><style>
 @media(display-mode:standalone){
  body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
@@ -1105,7 +1155,7 @@ window.MOYASSER_CONFIG = Object.freeze({
   supabasePublishableKey: "sb_publishable_6rKTvbYHoLLflwRT6Cu2jw_GSRVab79",
   paymentsEnabled: false,
   supportEmail: "",
-  version: "7.3.0"
+  version: "7.4.0"
 });
 </script>
 <script>"use strict";
@@ -2256,7 +2306,7 @@ window.MoyasserGulf = function(ctx) {
       return;
     }
     if(act==='g-copy'){
-      const invite=t('استخدم رمز الدعوة في قسم «دعواتي ومكافآتي» في مُيَسِّر','Use this code under Membership in moyasser')+'\n'+member().code+'\nhttps://adelraslan26-spec.github.io/moyasser-return/app/?v=73&invite='+member().code+'#auth/applicant';
+      const invite=t('استخدم رمز الدعوة في قسم «دعواتي ومكافآتي» في مُيَسِّر','Use this code under Membership in moyasser')+'\n'+member().code+'\nhttps://adelraslan26-spec.github.io/moyasser-return/app/?v=74&invite='+member().code+'#auth/applicant';
       try{await navigator.clipboard.writeText(invite);toast(t('نُسخت الدعوة.','Invitation copied.'))}
       catch{showModal(t('انسخ الدعوة','Copy invitation'),`<textarea readonly rows="5">${e(invite)}</textarea>`);modal.querySelector('textarea').select()}
       return
@@ -2524,7 +2574,34 @@ window.MoyasserGrowth=function({S,D,t,e,go,link,icon,notice,language,providers,d
 </script>
 <script>"use strict";
 window.MoyasserFee=n=>!(+n>=1)||+n>1000000000?0:+n<50000?199:+n<=100000?499:699;
-window.MoyasserMemberships=(t,inv=false)=>({
+window.MoyasserMemberships=(t,inv=false)=>inv?{
+ name:t('باقات المموّل','Funder plans'),
+ free:t('تصفّح جميع المشاريع مهما كان المبلغ أو العائد المتوقع. اختر أدوات المتابعة التي تناسبك وجرّبها مجاناً خلال الفترة التعريفية.','Browse every project regardless of amount or estimated return. Try the tools of your choice free during the introductory period.'),
+ plans:[
+   {name:t('الأساسية','Essential'),price:199,
+    summary:t('بيانات تواصل 5 عملاء شهرياً','Contact details for 5 clients per month'),
+    benefits:[
+     t('استعرض العائد المتوقع والمدة والضمانات المقترحة.','Review estimated returns, terms and proposed guarantees.'),
+     t('ابحث حسب القطاع والإمارة وفلتر الحسابات الموثّقة.','Filter by sector, emirate and verified accounts.'),
+     t('احفظ المشاريع في المفضلة وتابعها.','Save and follow projects in your favourites.')
+    ]},
+   {name:t('الاحترافية','Professional'),price:499,
+    summary:t('بيانات تواصل 20 عميلاً شهرياً','Contact details for 20 clients per month'),
+    benefits:[
+     t('كل مزايا الأساسية مع مقارنة 3 مشاريع وعوائدها جنباً إلى جنب.','All Essential features plus side-by-side comparison of up to 3 projects and their returns.'),
+     t('تلقَّ تنبيهات داخل التطبيق عند نشر طلب يناسب اهتماماتك.','Get in-app alerts when matching requests arrive.'),
+     t('راجع مؤشر جاهزية الملف وما ينقصه.','See file readiness and missing information.')
+    ]},
+   {name:t('النخبة','Elite'),price:699,
+    summary:t('بيانات تواصل 40 عميلاً شهرياً','Contact details for 40 clients per month'),
+    benefits:[
+     t('كل مزايا الاحترافية مع أسبقية 15 دقيقة للطلبات التي يختار أصحابها العرض المبكر.','All Professional features plus a 15-minute head start on opt-in requests.'),
+     t('اطّلع على تقارير تحليلية وترشيحات حسب اهتماماتك.','Get analytical reports and personalised recommendations.'),
+     t('أظهر شارة النخبة على منشوراتك.','Stand out with an Elite badge on your posts.')
+    ]}
+ ],
+ note:t('يُحتسب العميل مرة واحدة في الشهر عند فتح بياناته بعد موافقته، مع اشتراك مدفوع سارٍ للطرفين. لا تُحتسب المحادثات. العوائد تقديرية وقد تختلف عن النتائج الفعلية.','A client counts once per calendar month when you open their details with permission. Both members need active paid plans. Chats do not count. Actual returns may differ from estimates.')
+}:{
  name:t('باقات مُيَسِّر','Moyasser plans'),
  free:t('اختر الباقة وفق مبلغ التمويل. النشر والمحادثات داخل مُيَسِّر مجاناً خلال الفترة التعريفية.','Choose by funding amount. Posting and in-app chat are free during the introductory period.'),
  special:{
@@ -2536,34 +2613,34 @@ window.MoyasserMemberships=(t,inv=false)=>({
    {name:t('البداية','Essential'),price:199,
     summary:t('أقل من 50,000 درهم','Below AED 50,000'),
     benefits:[
-     inv?t('اعثر على طلبات ضمن ميزانيتك.','Find requests within your budget.'):t('حدّد احتياجك ومدة التمويل.','Set your funding need and term.'),
-     inv?t('ابحث عن أصحاب الحسابات الموثّقة.','Find verified applicants.'):t('تعرّف إلى المموّلين الموثّقين.','Find verified funders.'),
+     t('حدّد احتياجك ومدة التمويل.','Set your funding need and term.'),
+     t('تعرّف إلى المموّلين الموثّقين.','Find verified funders.'),
      t('ابدأ محادثة خاصة بعد قبول التواصل.','Chat privately after an introduction is accepted.')
     ]},
    {name:t('النمو','Growth'),price:499,
     summary:t('من 50,000 إلى 100,000 درهم','AED 50,000 to 100,000 inclusive'),
     benefits:[
-     inv?t('حدّد القطاعات التي تهمّك.','Choose your target sectors.'):t('اعرض خطة التوسّع ومدّة التمويل.','Share your expansion plans and term.'),
+     t('اعرض خطة التوسّع ومدّة التمويل.','Share your expansion plans and term.'),
      t('ابحث حسب الإمارة ونوع التمويل.','Filter by emirate and funding type.'),
-     inv?t('قارن حتى ثلاثة طلبات محفوظة.','Compare up to three saved requests.'):t('تابع ردود المموّلين في محادثات خاصة.','Follow funder responses in private chats.')
+     t('تابع ردود المموّلين في محادثات خاصة.','Follow funder responses in private chats.')
     ]},
    {name:t('الريادة','Premier'),price:699,
     summary:t('أكثر من 100,000 درهم','Over AED 100,000'),
     benefits:[
-     inv?t('استعرض مشاريع تتطلّب تمويلاً أكبر.','Explore larger funding requests.'):t('وضّح تفاصيل المشروع واستخدام المبلغ.','Describe your project and use of funds.'),
+     t('وضّح تفاصيل المشروع واستخدام المبلغ.','Describe your project and use of funds.'),
      t('رتّب الفرص حسب المبلغ أو المدة.','Sort opportunities by amount or term.'),
      t('احفظ الفرص وتابع طلبات التواصل.','Save opportunities and follow introductions.')
     ]}
  ],
- note:t('لكل باقة نطاق مستقل. تتطلّب مشاركة الهاتف والبريد موافقة صاحب البيانات واشتراكاً مدفوعاً سارياً للطرفين ضمن نطاق الطلب.','Each plan covers its own range. Sharing phone or email requires the owner’s consent and active paid subscriptions for both parties in the request’s range.')
-});
+ note:t('لكل باقة نطاق مستقل. تتطلّب مشاركة الهاتف والبريد موافقة صاحب البيانات واشتراكاً مدفوعاً سارياً للطرفين، على أن تتوافق باقة طالب التمويل مع المبلغ.','Each plan covers its own range. Sharing phone or email requires the owner’s consent and active paid subscriptions for both parties. The applicant’s plan must cover the amount.')
+};
 </script>
 <script>"use strict";
 window.MoyasserContact=function({S,t,e,icon,link,toast,send,check,form,row,box,toolbar,dt,headline}){
  const name=()=>t('بطاقة التواصل','Contact card');
  const person=x=>x==='investor'?t('مموّل','Funder'):t('طالب تمويل','Applicant');
  const access=(s,verb='')=>link(verb||name(),'#contact-card/'+s,'outline small','user');
- const intro=()=>t('الهاتف والبريد خاصّان. إظهارهما يتطلّب موافقة صاحب البطاقة واشتراكاً مدفوعاً سارياً للطرفين ضمن نطاق التمويل.','Phone and email are private. Sharing requires the card owner’s consent and active paid subscriptions for both members in this funding range.');
+ const intro=()=>t('الهاتف والبريد خاصّان. إظهارهما يتطلّب موافقة صاحب البطاقة واشتراكاً مدفوعاً سارياً للطرفين.','Phone and email are private. Sharing requires the card owner’s consent and active paid subscriptions for both members.');
  const locked=role=>`<div class="cr-lock">${icon('lock')}<div><strong>${t('بيانات التواصل مقفلة','Contact details locked')}</strong><p>${intro()}</p></div>${access(role,t('بطاقتي','My card'))}</div>`;
  function view(d){
    const {persona:role}=d;
@@ -2603,6 +2680,7 @@ window.MoyasserContact=function({S,t,e,icon,link,toast,send,check,form,row,box,t
    if(op==='reveal'){
      const result=await S.contact('reveal',key);if(!active())return false;
      el.replaceChildren();
+     if(result.remaining!=null)el.textContent=t('المتبقي هذا الشهر ','Remaining this month ')+Number(result.remaining);
      for(const field of ['phone','email']){
       if(!result[field])continue;
       const a=document.createElement('a');a.href=(field==='phone'?'tel:':'mailto:')+result[field];a.dir='ltr';a.textContent=result[field];el.appendChild(a);
@@ -2612,6 +2690,7 @@ window.MoyasserContact=function({S,t,e,icon,link,toast,send,check,form,row,box,t
    const data=await S.contact('status',key);if(!active())return false;
    el.innerHTML=(data.shared?form('c-withdraw',send(t('إيقاف مشاركة بطاقتي','Stop sharing my card'),'outline')):data.card?
     form('c-share',check(t('أوافق على مشاركة بطاقتي مع هذا العضو في هذه المحادثة فقط.','Share my card only with this member in this conversation.'))+send(t('مشاركة بطاقتي','Share my card')),`data-card="${e(data.card)}"`):access(data.persona))+
+    (data.limit?`<small>${t('عملاء هذا الشهر','Clients this month')} <bdi>${Number(data.used)} / ${Number(data.limit)}</bdi> · ${data.counted?t('سبق احتساب هذا العميل','This client already counts'):t('يُحتسب العميل عند فتح بياناته','Counts when details open')}</small>`:'')+
     (data.available?form('c-reveal',send(t('عرض بيانات الطرف الآخر','View their contact details'),'outline')):`<small>${t('لم يشارك الطرف الآخر بطاقته.','The other member hasn’t shared a card.')}</small>`);
    return false;
  }
@@ -2629,7 +2708,7 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
  const home=()=>t('فرص التمويل','Funding opportunities');
  const either=(map,ar,en)=>({all:[ar,en],...map});
  const group=either(sectors,'كل القطاعات','All sectors'),place=either(regions,'كل الإمارات','All emirates'),type=either(products,'كل الأنواع','All types');
- const warning=()=>t('فئة الربح تقدير من طالب التمويل. لا تضمن مُيَسِّر الأرباح أو الحصول على تمويل.','Profit categories are applicant estimates. Moyasser does not guarantee profit or funding.');
+ const warning=()=>t('فئة الربح والعائد لكامل المدة من تقديرات طالب التمويل. لا تضمن مُيَسِّر الأرباح أو الحصول على تمويل.','Profit categories and full-term returns are applicant estimates. Moyasser does not guarantee profit or funding.');
  const safe=()=>t('احمِ خصوصيتك. تجنّب الأسماء وأرقام الهواتف والحسابات والروابط والبيانات السرية.','Protect your privacy. Omit names, phone and account numbers, links and confidential information.');
  const choice=(value,caption,style='outline',attr='')=>`<button class="button ${style}" type="submit" value="${e(value)}" ${attr}>${caption}</button>`;
  const roleName=inv=>inv?t('مموّل','Funder'):t('طالب تمويل','Applicant');
@@ -2652,37 +2731,138 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
   form('b-review',row(a.status==='live'&&!a.reviewed?choice('reviewed',t('تمت مراجعة الفئة','Mark category reviewed'),'primary'):'',a.status==='hidden'?choice('restore',t('استعادة النشر','Restore post')):'')+
     `<details class="bm-disclose"><summary>${t('إرجاع للتعديل أو إخفاء','Request changes or hide')}</summary><label>${t('السبب الظاهر لصاحب المنشور','Reason shown to the author')}<textarea name="reason" maxlength="350" rows="2"></textarea></label>${row(a.status!=='returned'?choice('return',t('إرجاع للتعديل','Return for changes')):'',a.status!=='hidden'?choice('hide',t('إخفاء','Hide')):'')}</details>`,sid(a));
  }
- function card(a,mode='feed'){
+ const collateral={none:['دون ضمان','Unsecured'],asset:['رهن أصل','Asset pledge'],invoice:['مستحقات أو فواتير','Receivables or invoices'],guarantor:['كفالة','Guarantor'],other:['ضمان آخر','Other security']};
+ const stages={existing:['مشروع قائم','Existing business'],new:['مشروع جديد','New project']};
+ const structures={profit:['مشاركة بالأرباح','Profit sharing'],equity:['حصة ملكية','Equity stake'],other:['صيغة أخرى','Other arrangement']};
+ const pro=d=>d?.persona==='investor'&&d.plan>=499;
+ const elite=d=>pro(d)&&d.plan===699;
+ const pct=n=>n==null?'—':`<bdi dir="ltr">${fmt(n)}%</bdi>`;
+ const missing=()=>t('لم يُحدّد','Not specified');
+ const total=()=>t('العائد المتوقع لكامل المدة','Expected return over the full term');
+ const guardTitle=()=>t('الضمان المقترح','Proposed security');
+ const readiness=()=>t('جاهزية الملف','File readiness');
+ const optional=(title,name,value,max=10000,term=false)=>`<label>${title}<input type="number" name="${name}" value="${e(value??'')}" dir="ltr" inputmode="${term?'numeric':'decimal'}" min="${term?1:0}" step="${term?1:0.01}" max="${max}"></label>`;
+ function opportunity(a,allowEarly){
+   const extra=(title,name,values)=>sel(title,name,values,a[name]||'',missing(),false);
+   return `<fieldset class="mi-fields"><legend>${t('تفاصيل المشروع للمموّل','Project details for funders')}</legend>
+    ${grid(optional(total()+' %','returnPct',a.returnPct),extra(guardTitle(),'collateral',collateral),extra(t('مرحلة المشروع','Project stage'),'stage',stages),extra(t('صيغة التمويل','Structure'),'structure',structures))}
+    <small>${t('حقول اختيارية. قدّر عائد المموّل كنسبة من مبلغ التمويل لكامل المدة، وتجنّب إدخال نسبة الملكية أو العائد الشهري هنا.','Optional. Estimate the funder’s return as a percentage of the funded amount over the full term. Exclude ownership percentages and monthly rates.')}</small>
+    ${allowEarly?`<label class="mx-confirm"><input name="early" type="checkbox"><span>${t('اعرض طلبي أولاً لأعضاء النخبة لمدة 15 دقيقة، ثم انشره للجميع تلقائياً.','Give Elite members a 15-minute head start, then publish to everyone automatically.')}</span></label>`:''}</fieldset>`;
+ }
+ function investorFilters(q,opt){
+   return `${opt('stage','مرحلة المشروع','Project stage',stages)}${opt('structure','صيغة التمويل','Structure',structures)}${opt('collateral','الضمان المقترح','Proposed security',collateral)}
+   ${optional(t('أقل عائد لكامل المدة %','Min. full-term return %'),'returnMin',q.returnMin)}${optional(t('أعلى عائد لكامل المدة %','Max. full-term return %'),'returnMax',q.returnMax)}
+   ${optional(t('أقل مدة بالأيام','Min. days'),'minDays',q.minDays,3650,true)}${optional(t('أقصى مدة بالأيام','Max. days'),'maxDays',q.maxDays,3650,true)}`;
+ }
+ function publicDetails(a,mode,d){
+   if(a.kind!=='applicant')return '';
+   const display=mode==='detail'||mode==='review'||a.returnPct!=null||a.collateral||a.stage||a.structure;
+   const extra=display?`<div class="mi-meta">
+    <span><small>${total()}</small><b>${a.returnPct!=null?pct(a.returnPct):missing()}</b></span>
+    <span><small>${guardTitle()}</small><b>${a.collateral?v(collateral,a.collateral):missing()}</b></span>
+    <span><small>${t('المشروع والاتفاق','Project and terms')}</small><b>${[a.stage&&v(stages,a.stage),a.structure&&v(structures,a.structure)].filter(Boolean).join(' · ')||missing()}</b></span>
+    </div>`:'';
+   if(a.readiness==null||!pro(d)||a.mine)return extra;
+   const items=[[total(),a.returnPct!=null],[guardTitle(),!!a.collateral],[t('المرحلة','Stage'),!!a.stage],[t('صيغة التمويل','Structure'),!!a.structure],[t('توثيق الحساب','Account verification'),a.accountVerified]];
+   return extra+`<details class="mi-ready"><summary><span>${readiness()}</span><progress value="${+a.readiness}" max="100"></progress>${pct(a.readiness)}</summary>
+     <ul>${items.map(([title,ok])=>`<li>${ok?icon('check'):'—'} ${title}</li>`).join('')}</ul>
+     <small>${t('20 نقطة لكل عنصر مكتمل. يقيس المؤشر اكتمال الملف فقط، ولا يقيّم القدرة على السداد أو صحة التوقعات.','Each completed item adds 20 points. The score measures file completeness only. It does not assess creditworthiness or verify projections.')}</small></details>`;
+ }
+ function report(a,d){
+  if(!elite(d)||a.mine||a.kind!=='applicant'||a.status!=='live')return '';
+  const checkList=[
+    !a.accountVerified&&t('لم يكتمل توثيق الحساب.','Account verification is incomplete.'),
+    a.returnPct==null?t('اطلب تقدير العائد لكامل المدة وأساس احتسابه.','Ask how full-term return will be determined.'):t('اطلب أساس تقدير الإيرادات والمصاريف وجدول توزيع العوائد.','Check projected revenue, costs and the distribution schedule.'),
+    !a.collateral||a.collateral==='none'?t('لا يوجد ضمان محدّد في الطلب. ناقش آلية التعامل مع التعثّر.','No security is specified. Discuss what happens if payments stop.'):t('تحقّق من مستندات الضمان المقترح وقيمته.','Check the proposed security and its documented value.'),
+    a.stage==='new'?t('راجع خطة الإطلاق والجدول الزمني للتشغيل.','Review launch plans and the operating timeline.'):a.stage==='existing'?t('اطلب مقارنة التدفقات النقدية الفعلية بالتوقعات.','Compare historical cash flows with projections.'):t('استوضح مرحلة المشروع وتاريخ بدء النشاط.','Confirm the stage and trading history.'),
+    a.structure==='profit'?t('حدّد تعريف صافي الربح وآلية توزيع الخسائر.','Clarify net profit and loss allocation.'):a.structure==='equity'?t('راجع أساس تقييم الشركة وحصة الملكية وشروط التخارج.','Check valuation, ownership share and exit terms.'):t('استوضح صيغة الاتفاق ومدّته وآلية الخروج.','Clarify the agreement, duration and exit terms.')
+  ].filter(Boolean);
+  return `<details class="mi-report mx-fold"><summary>${icon('file')}${t('التقرير التحليلي للمشروع','Project analysis report')}</summary>
+   <section><span class="mi-byline">${t('مُيَسِّر · النخبة','moyasser · Elite')} · ${e(a.handle)} · ${dt(a.created)}</span>
+   <h2 dir="auto">${e(a.heading)}</h2><p dir="auto">${e(a.summary)}</p>
+   ${facts([[t('المبلغ والمدة','Amount and term'),amount(a.high)+' · '+days(a.days)],[t('القطاع والإمارة','Sector and emirate'),v(group,a.sector)+' · '+v(place,a.region)],[t('نوع التمويل','Funding'),v(type,a.product)+' · '+v(structures,a.structure)],[guardTitle(),v(collateral,a.collateral)],[total(),pct(a.returnPct)],[readiness(),pct(a.readiness)]])}
+   ${a.returnPct==null?'':`<div class="mi-estimate"><small>${t('العائد التقديري عند تمويل المبلغ كاملاً','Illustrative return if fully funded')}</small><strong>${amount(Math.round(a.high*a.returnPct)/100)}</strong>
+   <span>${amount(a.high)} × ${pct(a.returnPct)} · ${days(a.days)}</span></div>`}
+   <h3>${t('نقاط تستحق المراجعة','Points to review')}</h3><ul>${checkList.map(x=>`<li>${x}</li>`).join('')}</ul>
+   <small>${t('يستند التقرير إلى ما نشره صاحب الطلب. الجاهزية مقياس لاكتمال الملف. الأرقام تقديرات لكامل المدة، ولا تضمن مُيَسِّر العائد أو سداد رأس المال.','Based on the applicant’s disclosures. Readiness reflects completeness. All estimates cover the full term. Capital and returns are not guaranteed.')}</small>
+   ${typeof window.print==='function'?btn(t('طباعة التقرير','Print report'),'print-analysis','outline'):''}</section></details>`;
+ }
+ const badge=a=>a.elite?tag(icon('sparkle')+(a.introBadge?t('النخبة · تعريفي','Elite · Intro'):t('عضوية النخبة','Elite member')),'mi-elite'):'';
+ const tierName=d=>window.MoyasserMemberships(t,true).plans.find(x=>x.price===d.plan)?.name||t('الباقات','Plans');
+ function shortcuts(d,tab){
+  if(d.persona!=='investor')return '';
+  const open=(label,to,ic)=>link(label,'#market/'+to,tab===to?'primary':'ghost',ic);
+  return `<div class="mi-tools">
+   ${link(tierName(d),'#subscriptions','ghost','layers')}
+   ${pro(d)?open(t('تنبيهاتي','My alerts')+`<span class="mi-alerts" ${d.alerts?'':'hidden'}>${fmt(d.alerts)}</span>`,'alerts','bell'):''}
+   ${elite(d)?open(t('ترشيحاتي','For me'),'recommended','sparkle'):''}
+   ${d.billing?`<small>${t('عملاء هذا الشهر','Clients this month')} <bdi>${fmt(d.used)} / ${fmt(d.limit)}</bdi></small>`:''}</div>`;
+ }
+ function watchBox(d,tab){
+   if(!pro(d)||!['alerts','recommended'].includes(tab))return '';
+   const alert=tab==='alerts';
+   const explain=d.watch?Object.keys(d.watch).length?t('وفق معايير البحث المحفوظة.','Based on your saved search.'):t('كل طلب تمويل جديد.','All new requests.'):alert?t('تطابق طلبات التمويل مع اهتماماتك المنشورة.','Requests matching your published interests.'):t('نقارن اهتماماتك المنشورة وقطاع المشاريع المحفوظة ونوع تمويلها.','Based on your published interests and the sector and type of saved projects.');
+   return `<section class="mi-note"><strong>${alert?t('تنبيهات داخل التطبيق','In-app alerts'):t('لماذا تظهر هذه المشاريع؟','Why these projects?')}</strong><p>${explain} ${t('يمكنك حفظ بحث جديد من خيارات التصفية.','Save a new search using the filters.')}</p>
+    ${row(d.watch?btn(t('عرض معاييري','Show my filters'),'restore-watch','outline'):'',d.watch?form('b-unwatch',send(t('حذف البحث المحفوظ','Delete saved search'),'ghost')):'',alert&&d.alerts?form('b-seen',send(t('تحديد الكل كمقروء','Mark all read'))):'')}</section>`;
+ }
+ function recommended(a){
+   return `<small class="mi-why">${icon('sparkle')}${a.similar?t('من قطاع ونوع مشروع محفوظ','Same sector and type as a favourite'):a.fit?t('متوافق مع اهتمامك المنشور','Matches your published interest'):t('ضمن بحثك المحفوظ','Matches your saved search')}</small>`;
+ }
+ let pulseTimer,lastSignal='',signalUser='';
+ function stop(){clearTimeout(pulseTimer)}
+ function listen(d,relevant){
+   stop();
+   const who=S.state.user?.id;
+   if(!who||!pro(d))return;
+   const update=x=>{
+     if(x.latest&&x.alerts>0&&lastSignal!==x.latest&&signalUser===who)toast(t('طلب جديد يطابق اهتماماتك. افتح «تنبيهاتي» للاطّلاع عليه.','A new request matches your interests. Open My alerts to view it.'));
+     lastSignal=x.latest||'';signalUser=who;
+     document.querySelectorAll('.mi-alerts').forEach(n=>{n.hidden=!x.alerts;n.textContent=fmt(x.alerts)});
+   };
+   update(d);
+   async function tick(){
+     if(!relevant()||who!==S.state.user?.id)return;
+     if(!document.hidden)try{
+       const signal=await call('pulse');
+       if(!relevant()||who!==S.state.user?.id)return;update(signal);
+     }catch(err){if(err.message==='plan_required'||err.message==='session_expired')return}
+     if(relevant())pulseTimer=setTimeout(tick,8000);
+   }
+   pulseTimer=setTimeout(tick,8000);
+ }
+
+ function card(a,mode='feed',d={}){
   const inv=a.kind==='investor',admin=mode==='review',detail=mode==='detail',active=a.status==='live';
   const summary=inv&&a.low!==a.high?`<bdi>${fmt(a.low)} – ${fmt(a.high)}</bdi> ${t('درهم','AED')}`:amount(a.high);
   const description=inv?t('اهتمام بالتمويل','Funding interest'):t('طلب تمويل','Funding request');
   const label=inv?t('الفئات المطلوبة','Target categories'):t('تقدير صاحب الطلب','Applicant estimate');
   const actions=admin?moderation(a):!detail?`<div class="bm-actions">${link(a.mine?t('إدارة المنشور','Manage post'):t('التفاصيل والتواصل','Details & contact'),'#listing/'+a.id,'primary',a.mine?'file':'bubble')}${a.mine?'':mark(a)}</div>`:a.mine?row(['live','returned'].includes(a.status)?link(t('تعديل','Edit'),'#revise/'+a.id,'primary','file'):'',a.status!=='closed'?form('b-close',send(t('إغلاق المنشور','Close post'),'outline'),sid(a)):''):row(mark(a),link(t('طلباتي للتواصل','Introductions'),'#connections','outline','bubble'));
   return `<article class="bm-card ${inv?'bm-invest':'bm-ask'}">
-    <header>${authorTag(a,inv)}<div class="bm-tags">${a.accountVerified?verified():a.emailBadge?tag(icon('check')+t('بريد موثّق','Verified email'),'ok bp-badge'):''}${a.mine?tag(t('منشوري','Mine')):''}${admin||!active?stateTag(a.status):''}${a.fit?tag(t('يطابق منشورك','Matches your post'),'ok'):''}</div></header>
+    <header>${authorTag(a,inv)}<div class="bm-tags">${badge(a)}${a.earlyUntil?tag(t('عرض مبكر','Early access'),'gold'):''}${a.fresh?tag(t('جديد','New'),'ok'):''}${a.accountVerified?verified():a.emailBadge?tag(icon('check')+t('بريد موثّق','Verified email'),'ok bp-badge'):''}${a.mine?tag(t('منشوري','Mine')):''}${admin||!active?stateTag(a.status):''}${a.fit?tag(t('يطابق منشورك','Matches your post'),'ok'):''}</div></header>
     <div><strong class="bm-intent">${description}</strong><h2 dir="auto">${e(a.heading)}</h2><p dir="auto" class="bm-summary">${e(a.summary)}</p></div>
     <div class="bm-data"><div><small>${inv?t('نطاق التمويل','Funding range'):t('المبلغ المطلوب','Amount needed')}</small><b>${summary}</b></div><div><small>${inv?t('المدة القصوى','Max. term'):t('المدة','Term')}</small><b>${days(a.days)}</b></div><div><small>${label}</small><b>${v(inv?spans:bands,a.band)}</b></div></div>
     <div class="bm-tags">${[v(place,a.region),v(group,a.sector),v(type,a.product)].map(x=>tag(x)).join('')}${a.reviewed?tag(t('تمت مراجعة الفئة','Category reviewed'),'ok'):''}${inv&&a.verified?tag(t('شريك مُيَسِّر','Moyasser partner'),'ok'):''}</div>
+    ${publicDetails(a,mode,d)}${mode==='recommended'?recommended(a):''}
     ${a.feedback?`<p class="bm-note">${e(a.feedback)}</p>`:''}${actions}
    </article>`;
  }
- function filters(ctx){
+ function filters(ctx,d,admin){
   const q=ctx.filters;
   const opt=(key,ar,en,map)=>sel(t(ar,en),key,map,q[key]||'',t('الكل','All'),false);
   return form('b-filter',`<div class="bm-search"><label>${icon('search')}<input type="search" name="search" dir="auto" maxlength="100" value="${e(q.search||'')}" placeholder="${t('ابحث في المنشورات…','Search posts…')}" aria-label="${t('كلمة البحث','Search posts')}"></label>${send(t('بحث','Search'))}</div>
-    <details class="bm-disclose" ${Object.keys(q).some(k=>k!=='search'&&q[k])?'open':''}><summary>${t('تصفية حسب المبلغ والفئة والقطاع والإمارة','More filters')}</summary>
+    <details class="bm-disclose" ${Object.keys(q).some(k=>k!=='search'&&q[k])?'open':''}><summary>${t('تصفية حسب العائد والمدة والضمانات والمزيد','More filters')}</summary>
     <div class="bm-fields">${opt('product','نوع التمويل','Funding type',products)}${opt('sector','القطاع','Sector',sectors)}${opt('region','الإمارة','Emirate',regions)}${opt('band','فئة الربح','Profit category',bands)}
-    <label>${t('الميزانية بالدرهم','Budget in AED')}<input name="amount" type="number" inputmode="decimal" min="1" max="1000000000" step=".01" value="${e(q.amount||'')}"></label></div>
-    ${sel(t('ترتيب النتائج','Sort by'),'sort',{amount:['المبلغ من الأقل','Amount, low to high'],largest:['المبلغ من الأعلى','Amount, high to low'],term:['أقصر مدة أولاً','Shortest term']},q.sort||'',t('الأحدث أولاً','Most recent'),false)}
+    <label>${t('الميزانية بالدرهم','Budget in AED')}<input name="amount" type="number" inputmode="decimal" min="1" max="1000000000" step=".01" value="${e(q.amount||'')}"></label>${ctx.id==='investor'?'':investorFilters(q,opt)}</div>
+    ${sel(t('ترتيب النتائج','Sort by'),'sort',{return:['أعلى عائد لكامل المدة','Highest full-term return'],amount:['المبلغ من الأقل','Amount, low to high'],largest:['المبلغ من الأعلى','Amount, high to low'],term:['أقصر مدة أولاً','Shortest term']},q.sort||'',t('الأحدث أولاً','Most recent'),false)}
     <div class="bp-filters"><label class="mx-confirm"><input type="checkbox" name="verifiedOnly" ${q.verifiedOnly?'checked':''}><span>${t('الحسابات الموثّقة فقط','Verified accounts only')}</span></label>${ctx.id==='investor'?'':`<label class="mx-confirm"><input type="checkbox" name="emailOnly" ${q.emailOnly?'checked':''}><span>${t('طلبات أصحاب البريد الموثّق فقط','Only requests with verified email')}</span></label>`}
     <label class="mx-confirm"><input type="checkbox" name="reviewedOnly" ${q.reviewedOnly?'checked':''}><span>${t('الفئات التي راجعتها الإدارة فقط','Reviewed categories only')}</span></label></div>
     <small>${t('تظهر الطلبات حتى ميزانيتك واهتمامات المموّلين التي تشمل هذا المبلغ.','Shows requests up to your budget and funders whose range includes it.')}</small>
-    ${row(send(t('تطبيق','Apply')),btn(t('مسح الفلاتر','Clear filters'),'clear','ghost'))}</details>`);
+    ${row(send(t('تطبيق','Apply')),pro(d)&&!admin&&ctx.id!=='investor'?choice('watch',t('احفظ معايير التنبيه','Save alert filters'),'outline'):'',btn(t('مسح الفلاتر','Clear filters'),'clear','ghost'))}</details>`);
  }
  function feed(ctx,d,admin){
   const inv=d.persona==='investor',tab=ctx.id||'all',hasFilter=Object.values(ctx.filters).some(Boolean);
   const tabs=admin?{all:['الكل','All'],unreviewed:['بانتظار المراجعة','Unreviewed'],flagged:['البلاغات','Reported'],hidden:['المخفية والمعادة','Hidden or returned']}:{all:['الكل','All'],applicant:['طلبات التمويل','Requests'],investor:['المموّلون','Funders'],fit:['مطابقات','Matches'],mine:['منشوراتي','My posts'],saved:['المحفوظة','Saved']};
-  const label=Object.hasOwn(tabs,tab)?v(tabs,tab):v(tabs,'all');
+  const label=tab==='alerts'?t('تنبيهاتي','My alerts'):tab==='recommended'?t('ترشيحاتي','For me'):Object.hasOwn(tabs,tab)?v(tabs,tab):v(tabs,'all');
   const bar=`<nav class="bm-tabs" aria-label="${t('عرض المنشورات','Browse posts')}">${Object.keys(tabs).map(k=>link(v(tabs,k)+(k==='fit'&&d.fits?' · '+fmt(d.fits):''),'#'+ctx.page+(k==='all'?'':'/'+k),k===tab?'active':'ghost')).join('')}</nav>`;
   const top=admin?toolbar('control',t('الإدارة','Management'))+headline('layers',t('للإدارة فقط','Management only'),t('مراجعة المنشورات','Review posts'),t('راجع الفئة التي اختارها العضو أو أعد المنشور له لتصحيحها. الإرجاع والإخفاء ينهيان التواصل المرتبط بالمنشور.','Review the selected category or return the post to its author. Returning or hiding a post ends linked conversations.')):
   `<section class="bm-hero"><div><span>${icon('home')}${t('مُيَسِّر  /  الإمارات','moyasser  /  UAE')}</span><h1 id="page-title" tabindex="-1">${home()}</h1><p>${inv?t('ابحث عن مشروع يناسبك أو انشر ما ترغب بتمويله.','Find projects or share what you want to fund.'):t('انشر احتياجك أو ابحث عن مموّل يناسب مشروعك.','Describe what you need or find a funder for your project.')}</p></div>
@@ -2695,10 +2875,10 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
     </section>
     <section class="bm-panel bm-asidehelp"><h3>${t('كيف تظهر المطابقات؟','How do matches work?')}</h3><p>${t('نقارن المبلغ والمدة والإمارة والقطاع ونوع التمويل وفئة الربح بين منشورك ومنشورات الطرف الآخر.','We compare amount, term, emirate, sector, funding type and profit category with your post.')}</p></section></aside>`;
   const none=tab==='fit'?t('لا توجد مطابقات حالياً','No matches yet'):tab==='mine'?t('لم تنشر بعد','You haven’t posted yet'):tab==='saved'?t('لا توجد منشورات محفوظة','No saved posts'):t('لا توجد منشورات هنا بعد','No posts here yet');
-  const body=d.items.length?d.items.map(a=>card(a,admin?'review':'feed')).join(''):empty(tab==='saved'?'bookmark':'layers',hasFilter?t('لم نجد نتائج','No results'):none,admin?'':hasFilter?t('جرّب توسيع نطاق البحث.','Try a broader search.'):tab==='saved'?t('استخدم زر الحفظ للعودة إلى أي منشور لاحقاً.','Save posts to find them here.'):t('تظهر هنا طلبات التمويل واهتمامات المموّلين المنشورة للأعضاء.','Shared requests and funding interests appear here.'),hasFilter?btn(t('مسح الفلاتر','Clear filters'),'clear'):admin?'':tab==='saved'?link(home(),'#market'):'');
-  return top+`<div class="bm-layout ${admin?'bm-wide':''}"><div class="bm-stream"><section class="bm-panel">${bar}${!admin&&d.plan&&tab!=='mine'?`<div class="cr-tier">${link(icon('layers')+window.MoyasserMemberships(t).plans.find(x=>x.price===d.plan)?.summary,'#subscriptions','ghost')}${form('b-range',choice(0,t('كل المبالغ','All amounts'),'ghost'))}</div>`:''}${filters(ctx)}</section>
+  const body=d.items.length?d.items.map(a=>card(a,admin?'review':tab==='recommended'?tab:'feed',d)).join(''):empty(tab==='saved'?'bookmark':'layers',hasFilter?t('لم نجد نتائج','No results'):none,admin?'':hasFilter?t('جرّب توسيع نطاق البحث.','Try a broader search.'):tab==='saved'?t('استخدم زر الحفظ للعودة إلى أي منشور لاحقاً.','Save posts to find them here.'):t('تظهر هنا طلبات التمويل واهتمامات المموّلين المنشورة للأعضاء.','Shared requests and funding interests appear here.'),hasFilter?btn(t('مسح الفلاتر','Clear filters'),'clear'):admin?'':tab==='saved'?link(home(),'#market'):'');
+  return top+`<div class="bm-layout ${admin?'bm-wide':''}"><div class="bm-stream"><section class="bm-panel">${bar}${admin?'':shortcuts(d,tab)}${!admin&&!inv&&d.plan&&tab!=='mine'?`<div class="cr-tier">${link(icon('layers')+window.MoyasserMemberships(t).plans.find(x=>x.price===d.plan)?.summary,'#subscriptions','ghost')}${form('b-range',choice(0,t('كل المبالغ','All amounts'),'ghost'))}</div>`:''}${filters(ctx,d,admin)}</section>${admin?'':watchBox(d,tab)}
     <div class="bm-line"><h2>${label} <span>${fmt(d.total)}</span></h2>${btn(t('تحديث','Refresh'),'refresh','ghost','','sparkle')}</div>
-    ${!admin&&tab==='saved'?compareSaved(ctx,d):''}${body}${pages(ctx,ctx.offset+15<d.total)}${admin?'':`<small class="bm-legal">${warning()}</small>`}</div>${panel}</div>`;
+    ${!admin&&tab==='saved'&&pro(d)?compareSaved(ctx,d):''}${body}${pages(ctx,ctx.offset+15<d.total)}${admin?'':`<small class="bm-legal">${warning()}</small>`}</div>${panel}</div>`;
  }
 
 
@@ -2722,9 +2902,10 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
     `<small>${safe()}</small>`+
     grid(attributes('product','نوع التمويل','Funding type',products,type),attributes('sector','القطاع','Sector',sectors,group),attributes('region','الإمارة','Emirate',regions,place),num(inv?t('المدة القصوى بالأيام','Maximum days'):t('مدة التمويل بالأيام','Term in days'),'days',a.days||ref?.days||'',3650,'1'),
       inv?num(t('الحد الأدنى بالدرهم','Minimum AED'),'low',low):'',num(inv?t('الحد الأقصى بالدرهم','Maximum AED'):t('المبلغ المطلوب بالدرهم','Amount needed in AED'),'high',high))+
-    `<div class="cr-hint" aria-live="polite" data-plan="${selected}">${amountNote(high,inv?low:'',selected)}</div>`+
+    `<div class="cr-hint" aria-live="polite" data-plan="${selected}">${amountNote(high,low,selected,inv)}</div>`+
+    (inv?'':opportunity(a,!edit&&!res))+
     sel(inv?t('فئات الأرباح التي تهمّك','Profit categories of interest'):t('فئة ربح المشروع المتوقّع','Expected project profit category'),'band',inv?spans:bands,a.band?String(a.band):'',pick)+
-    `<p class="bm-note">${inv?t('نستخدم هذه الفئات في اقتراح المطابقات. اختر نطاقاً مالياً واحداً لكل منشور.','Profit categories help us find matches. Choose one funding range per post.'):t('اختر تقديرك أنت. يمكن للإدارة مراجعة الفئة وإعادة المنشور للتصحيح.','Choose your own estimate. Management can review it and return the post for correction.')} ${warning()}</p>`+
+    `<p class="bm-note">${inv?t('نستخدم هذه الفئات لاقتراح المطابقات. يمكنك تصفّح كل المشاريع مهما كانت فئتها.','Categories help us find matches. Every category is available on all plans.'):t('اختر تقديرك أنت. يمكن للإدارة مراجعة الفئة وإعادة المنشور للتصحيح.','Choose your own estimate. Management can review it and return the post for correction.')} ${warning()}</p>`+
     (edit?`<p>${t('يُنهي التعديل دعوات التواصل المعلّقة ويعيد الفئة للمراجعة.','Editing ends pending invitations and resets the category review.')}</p>`:'')+
     check(t('أوافق على عرض بيانات هذا المنشور لأعضاء مُيَسِّر بمعرّف مستعار. لن تظهر مرفقاتي أو بيانات حسابي.','I agree to show this post to members under an alias. My account details and private attachments stay private.'))+
     (!inv&&d.badgeEligible?`<label class="mx-confirm"><input name="showBadge" type="checkbox" ${a.emailBadge?'checked':''}><span>${t('إظهار شارة «بريد موثّق» على طلبي دون عرض عنوان البريد.','Show a verified email badge on my request without disclosing my email address.')}</span></label>`:'')+
@@ -2741,7 +2922,7 @@ window.MoyasserMarket=function({S,contact,t,e,icon,link,toast,btn,send,check,sel
     (!invites?`<p>${t('يلزم منشور مقابل يتوافق مع مبلغ التمويل.','You need a corresponding post covering the funding amount.')}</p>`:'')+
     link(publish(!inv),'#compose/'+a.id,invites?'outline':'primary','plus'),'bubble')+
     `<details class="mx-fold"><summary>${t('الإبلاغ عن المنشور','Report post')}</summary>${form('b-flag',area(t('سبب البلاغ','Reason'),'reason',350)+send(t('إرسال البلاغ للإدارة','Report to management')),sid(a))}</details>`;
-  return back()+`<div class="bm-editor">${card(a,'detail')}${a.accountVerified?`<p class="vx-explain">${icon('verified')}${t('راجعت إدارة مُيَسِّر الهوية والرخصة للشركات. التوثيق يخصّ الحساب ولا يقيّم الملاءة المالية.','Moyasser reviewed ID and, for companies, the trade licence. Account verification does not assess creditworthiness.')}</p>`:''}<p>${warning()} ${safe()}</p>${intro}</div>`;
+  return back()+`<div class="bm-editor">${card(a,'detail',d)}${report(a,d)}${a.accountVerified?`<p class="vx-explain">${icon('verified')}${t('راجعت إدارة مُيَسِّر الهوية والرخصة للشركات. التوثيق يخصّ الحساب ولا يقيّم الملاءة المالية.','Moyasser reviewed ID and, for companies, the trade licence. Account verification does not assess creditworthiness.')}</p>`:''}<p>${warning()} ${safe()}</p>${intro}</div>`;
  }
 
 function plans(d){
@@ -2749,29 +2930,29 @@ function plans(d){
    const a=catalogue.special;
    const special=inv?'':`<section class="bp-applicant cr-premium"><i>${icon('headset')}</i><div><h2>${a.name}</h2><p>${a.text}</p></div><strong>${amount(a.price)}</strong>
     <div class="cr-priority">${link(t('طلب تمويل بنكي','Bank funding request'),'#funding/channels','outline','building')}${link(t('طلب مدير حساب','Request an account manager'),'#funding/manager','primary','headset')}</div></section>`;
-   return `<div class="bp-title"><h1 id="page-title" tabindex="-1">${catalogue.name}</h1><p>${catalogue.free}</p></div>
+   return `<div class="bp-title"><h1 id="page-title" tabindex="-1">${t('باقات مُيَسِّر','Moyasser plans')}</h1><p>${catalogue.free}</p></div>
     <div class="cr-pick">${form('b-role',['applicant','investor'].map(k=>choice(k,roleName(k==='investor'),k===d.persona?'primary':'outline',`aria-pressed="${k===d.persona}"`)).join(''))}</div>
-    <section class="bp-funders"><div class="bm-line"><h2>${inv?t('باقات المموّل','Funder plans'):t('باقات طالب التمويل','Applicant plans')}</h2>${d.plan?form('b-range',choice(0,t('كل المبالغ','All amounts'),'ghost')):''}</div>
+    <section class="bp-funders"><div class="bm-line"><h2>${inv?t('باقات المموّل','Funder plans'):t('باقات طالب التمويل','Applicant plans')}</h2>${!inv&&d.plan?form('b-range',choice(0,t('كل المبالغ','All amounts'),'ghost')):''}</div>
     <div class="bm-prices">${catalogue.plans.map(({name,price,summary,benefits},i)=>{
       const active=d.plan===price;
       return form('b-range',`<button type="submit" value="${price}" class="bm-price ${active?'selected':''}" aria-pressed="${active}">
        <span class="bp-name">${icon(['briefcase','layers','sparkle'][i])}${name}${active?`<small>${t('اختيارك','Selected')}</small>`:''}</span>
-       <strong>${amount(price)}</strong><span class="bp-summary">${summary}</span>
+       <strong>${amount(price)}${inv?` <small>${t('شهرياً','/ month')}</small>`:''}</strong><span class="bp-summary">${summary}</span>
        <span class="bm-ticks">${benefits.map(s=>`<span>${icon('check')}<span>${s}</span></span>`).join('')}</span>
-       <span class="bm-use">${inv?t('عرض طلبات التمويل','Browse requests'):t('عرض المموّلين','Browse funders')}</span></button>`);
+       <span class="bm-use">${inv&&d.free&&!active?t('اختيار الباقة','Select plan'):inv?t('عرض طلبات التمويل','Browse requests'):t('عرض المموّلين','Browse funders')}</span></button>`);
     }).join('')}</div></section>${special}<small class="bp-note">${catalogue.note}</small>`;
  }
- function amountNote(high,low,selected){
+ function amountNote(high,low,selected,inv){
    const price=window.MoyasserFee(high);
    if(low&&high&&Number(low)>Number(high))return t('يجب ألّا يتجاوز الحد الأدنى الحد الأقصى.','The minimum cannot exceed the maximum.');
-   if(low&&price&&window.MoyasserFee(low)!==price)return t('اختر حدّين ضمن باقة واحدة. يمكن نشر اهتمام مستقل لكل نطاق.','Keep both amounts in one range. Publish a separate interest for another range.');
+   if(inv)return t('اختر ميزانيتك بحرية. جميع باقات المموّل تشمل كل المبالغ.','Set your own budget. Every funder plan covers all amounts.');
    const plan=window.MoyasserMemberships(t).plans.find(x=>x.price===(price||selected));
    return plan?`${plan.name} · ${fmt(plan.price)} ${t('درهم','AED')} — ${plan.summary}`:t('تُحدّد الباقة حسب المبلغ. 199 لأقل من 50,000، و499 من 50,000 إلى 100,000، و699 لما فوق ذلك.','AED 199 below 50,000, AED 499 from 50,000 through 100,000 and AED 699 above that.');
  }
  document.addEventListener('input',ev=>{
    const f=ev.target.form;
    if(f?.dataset.f5Form!=='b-publish'||!['low','high'].includes(ev.target.name))return;
-   const out=f.querySelector('.cr-hint');out.textContent=amountNote(f.elements.high.value,f.elements.low?.value,+out.dataset.plan);
+   const out=f.querySelector('.cr-hint');out.textContent=amountNote(f.elements.high.value,f.elements.low?.value,+out.dataset.plan,f.dataset.kind==='investor');
  });
  function compareSaved(ctx,d){
   const requests=d.items.filter(a=>a.kind==='applicant'&&a.saved);
@@ -2779,12 +2960,14 @@ function plans(d){
   const active=requests.filter(a=>ctx.compared?.includes(a.id));
   const fields=[
    [t('المبلغ','Amount'),a=>amount(a.high)],[t('المدة','Term'),a=>days(a.days)],
+   [total(),a=>pct(a.returnPct)],[guardTitle(),a=>v(collateral,a.collateral)],
+   [t('المرحلة','Stage'),a=>v(stages,a.stage)],[t('صيغة التمويل','Structure'),a=>v(structures,a.structure)],[readiness(),a=>pct(a.readiness)],
    [t('الربح المتوقع','Expected profit'),a=>v(bands,a.band)],[t('الإمارة','Emirate'),a=>v(place,a.region)],
    [t('القطاع','Sector'),a=>v(group,a.sector)],[t('نوع التمويل','Type'),a=>v(type,a.product)],
    [t('الشارات','Badges'),a=>[a.accountVerified?t('حساب موثّق','Verified account'):a.emailBadge&&t('بريد موثّق','Verified email'),a.reviewed&&t('فئة مُراجعة','Category reviewed')].filter(Boolean).join(' · ')||'—']
   ];
   return `<details class="mx-fold bp-compare" ${active.length>1?'open':''}><summary>${icon('layers')}${t('مقارنة الطلبات المحفوظة','Compare saved requests')}</summary>
-   ${form('b-compare',`<small>${t('اختر طلبين أو ثلاثة من هذه الصفحة.','Select two or three requests on this page.')}</small><div class="bp-picks">${requests.map(a=>`<label class="mx-confirm"><input name="pick" value="${e(a.id)}" type="checkbox" ${active.includes(a)?'checked':''}><span dir="auto">${e(a.heading)}</span></label>`).join('')}</div>`+send(t('عرض المقارنة','Compare')))}
+   ${form('b-compare',`<small>${t('اختر طلبين أو ثلاثة. راعِ اختلاف المدد عند مقارنة العائد لكامل الفترة.','Select two or three requests. Compare durations alongside full-term estimates.')}</small><div class="bp-picks">${requests.map(a=>`<label class="mx-confirm"><input name="pick" value="${e(a.id)}" type="checkbox" ${active.includes(a)?'checked':''}><span dir="auto">${e(a.heading)}</span></label>`).join('')}</div>`+send(t('عرض المقارنة','Compare')))}
    ${active.length<2?'':`<div class="table-scroll" tabindex="0"><table><thead><tr><th>${t('الطلب','Request')}</th>${active.map(a=>`<th scope="col">${link(e(a.heading),'#listing/'+a.id,'ghost')}</th>`).join('')}</tr></thead><tbody>${fields.map(([h,get])=>`<tr><th scope="row">${h}</th>${active.map(a=>`<td>${get(a)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
    </details>`;
  }
@@ -2801,7 +2984,7 @@ function plans(d){
    ['accepted','pending'].includes(d.state)?form('b-decide',choice('ended',d.state==='pending'?t('سحب الطلب','Withdraw'):t('إنهاء المحادثة','End chat'),'ghost')):'';
   const info=(d.state==='pending'&&d.outgoing&&d.active)?`<p>${t('تم إرسال طلبك. يمكنك المراسلة بعد القبول.','Invitation sent. Messaging opens after acceptance.')}</p>`:!d.active?`<p>${t('أحد المنشورين لم يعد متاحاً.','One of the posts is no longer available.')}</p>`:'';
   return toolbar('connections',t('التواصل','Inbox'))+`<div class="bm-editor"><div class="bm-line"><h1 id="page-title" tabindex="-1">${t('التواصل','Introduction')}</h1>${stateTag(d.state)}</div>${d.partner?.accountVerified?verified():''}${pair(d)}
-   ${d.partner?`<details class="mx-fold" ${incoming?'open':''}><summary>${t('منشور الطرف الآخر','Other member’s post')}</summary>${card(d.partner,'compact')}</details>`:''}
+   ${d.partner?`<details class="mx-fold" ${incoming?'open':''}><summary>${t('منشور الطرف الآخر','Other member’s post')}</summary>${card(d.partner,'compact',d)}</details>`:''}
    ${info}${actions}${open&&d.partner&&ctx.offset===0?contact.panel('link',ctx.id,d.partner.kind==='applicant'?'investor':'applicant',d.billing):''}${pages(ctx,d.messages.length>50,50)}
    <div class="bm-messages">${d.messages.slice(-50).map(x=>`<div class="bm-msg ${x.mine?'mine':''}"><p dir="auto">${e(x.body)}</p><small>${x.mine?t('أنت','You'):t('الطرف الآخر','Member')} · ${dt(x.at)}</small></div>`).join('')}</div>
    ${open&&ctx.offset===0?box('',form('b-reply',area(t('رسالتك','Your message'),'summary',1000,1,t('اكتب رسالة…','Type a message…'))+`<small>${t('لا ترسل أموالاً أو بيانات بنكية أو رموز تحقّق.','Do not send money, bank details or verification codes.')}</small>`+send(t('إرسال','Send')))):''}</div>`;
@@ -2832,8 +3015,17 @@ function plans(d){
    if(picks.length<2||picks.length>3)throw Error('compare_count');
    ctx.compared=picks;return;
   }
-  if(op==='filter'){ctx.compared=null;ctx.filters=d;ctx.offset=0;return}
-  if(op==='role'){await call('enter',{kind:val});ctx.offset=0;ctx.filters={};return}
+  if(op==='filter'){
+    if(val==='watch'){
+      await call('watch',d);toast(t('حُفظت اهتماماتك للتنبيهات','Alert filters saved'));
+      ctx.offset=0;ctx.filters={};ctx.compared=null;if(ctx.id!=='alerts')return 'market/alerts';return;
+    }
+    ctx.compared=null;ctx.filters=d;ctx.offset=0;return
+  }
+  if(op==='unwatch'||op==='seen'){
+    await call(op,{through:ctx.data.latest});ctx.offset=0;if(op==='unwatch')ctx.filters={};return;
+  }
+  if(op==='role'){await call('enter',{kind:val});ctx.offset=0;ctx.filters={};if(['alerts','recommended'].includes(ctx.id))return 'market';return}
   if(op==='range'){
    const role=ctx.data.persona;
    await call('plan',{kind:role,price:val});
@@ -2843,7 +3035,7 @@ function plans(d){
   if(op==='publish'){
    ctx.key??=crypto.randomUUID();
    const edit=ctx.page==='revise',res=ctx.page==='compose';
-   const a=await call(edit?'edit':'post',{...d,kind,showBadge:d.showBadge==='on',consent:!!d.consent,key:ctx.key,...(edit?{id:ctx.id,revision:ctx.data.post.revision}:{})});
+   const a=await call(edit?'edit':'post',{...d,kind,early:d.early==='on',showBadge:d.showBadge==='on',consent:!!d.consent,key:ctx.key,...(edit?{id:ctx.id,revision:ctx.data.post.revision}:{})});
    if(ctx.data.persona!==kind)await call('enter',{kind}).catch(()=>null);
    toast(t('تم نشر إعلانك','Post published'));
    return res?'listing/'+ctx.id:edit?'listing/'+a.id:'market';
@@ -2872,7 +3064,7 @@ function plans(d){
   }
   throw Error('bad_input');
  }
- return {routes,load,view,save};
+ return {routes,load,view,save,listen,stop};
 };
 </script>
 <script>"use strict";
@@ -3216,7 +3408,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
   if(home?.seat)extras.push(home.seat.kind==='investor'?['capital','wallet',['ملف المموّل','Funder workspace']]:['institutions','building',['صندوق الجهة','Institution inbox']]);
   return [...primary,...extras,['dashboard','briefcase',['أدوات الأعمال','Business tools']],['directory','building',['دليل جهات التمويل','Provider directory']],['member','user',['دعواتي ومكافآتي','Invites & rewards']],['support','headset',['الدعم والمساعدة','Help & support']]];
  }
- function leave(){clearTimeout(timer);contact.clear();current=null;if(lastUser!==S.state.user?.id){home=null;primed=false;landing='market';lastUser=S.state.user?.id||''}}
+ function leave(){clearTimeout(timer);board.stop();contact.clear();current=null;if(lastUser!==S.state.user?.id){home=null;primed=false;landing='market';lastUser=S.state.user?.id||''}}
  function reset(){leave();home=null;pick='';lastUser='';landing='market';primed=false}
  function mount(route){
   current={...route,mode:isExtra(route.page)?growth.mode(route):modeFor(route.page),offset:0,filters:{},dirty:false,version:0};
@@ -3225,10 +3417,12 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
  function error(err){
   return ({
    ...verification.errors(),
+   contact_quota:t('اكتمل حد العملاء لهذا الشهر. يمكنك إعادة فتح البطاقات المحتسبة التي ما زالت مشاركتها سارية.','Monthly limit reached. You can reopen counted cards while they remain shared.'),
+   bad_filters:t('راجع حدود العائد والمدة. يجب أن يكون الحد الأدنى أصغر من الحد الأقصى أو مساوياً له.','Check the return and term. Minimums must not exceed maximums.'),
    contact_locked:t('بيانات التواصل مقفلة. يمكنك متابعة المحادثة هنا.','Contact details are locked. You can keep chatting here.'),
    contact_format:t('أدخل بريداً صحيحاً أو رقم هاتف مع رمز الدولة.','Enter a valid email or a phone number with country code.'),
-   amount_range:t('اختر مبلغاً ضمن نطاق واحد وتحقّق من توافق مبلغ الطلب مع نطاق المموّل.','Use a single range and check that the request fits the funder’s budget.'),
-   plan_required:t('اختر اشتراكاً مناسباً لنطاق الطلب.','Choose a plan covering this request.'),
+   amount_range:t('تحقّق من الحدّين ومن توافق مبلغ الطلب مع ميزانية المموّل.','Check the minimum and maximum and the funder’s budget.'),
+   plan_required:t('اختر باقة تشمل هذه الميزة.','Choose a plan that includes this feature.'),
    compare_count:t('اختر طلبين أو ثلاثة للمقارنة.','Choose two or three requests to compare.'),
    remove_contact:t('احذف بيانات التواصل والأرقام الطويلة والروابط وعلامات HTML.','Remove contact details, long numbers, links and HTML marks.'),
    wrong_file:t('اختر ملف PDF أو صورة JPG أو PNG سليمة حتى 10 ميغابايت.','Select a valid PDF, JPG or PNG up to 10 MB.'),
@@ -3478,6 +3672,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
       if(!relevant())return;html=listView(ctx,data);
     }
     if(!relevant())return;
+    if(board.routes.includes(ctx.page))board.listen(data,relevant);
     if(silent&&(ctx.dirty||busy||appPage().querySelector('details[open],:focus-within'))){
       if(snapshot(ctx.data)!==snapshot(data))toast(t('وصل تحديث. احفظ التغييرات ثم حدّث الصفحة.','An update arrived. Finish editing and refresh.'));
       return;
@@ -3584,6 +3779,8 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
      return;
    }
    if(action==='page'){ctx.offset=Math.max(0,ctx.offset+Number(b.dataset.step));await load(ctx)}
+   if(action==='print-analysis'&&ctx.page==='listing'&&ctx.data?.plan===699){window.print();return}
+   if(action==='restore-watch'&&ctx.data?.watch){ctx.filters={...ctx.data.watch};ctx.offset=0;await load(ctx);const el=appPage().querySelector('[data-f5-form=b-filter] details');if(el){el.open=true;el.scrollIntoView({block:'nearest'})}return}
    if(action==='clear'){ctx.filters={};ctx.offset=0;await load(ctx)}
    if(action==='refresh'){
      if(ctx.dirty&&!confirm(t('تجاهل التغييرات غير المحفوظة وتحديث البيانات؟','Discard unsaved changes and reload?')))return;
@@ -3959,7 +4156,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
     const privacy=route.page==='privacy';
     const sections=privacy?[
       [t('توثيق طالب التمويل والمموّل','Applicant and funder verification'),t('بموافقتك نحفظ الاسم وصور الهوية والرخصة للشركات في الهند. يطّلع عليها مالك مُيَسِّر وحده من لوحة الإدارة. تُزال الصور والأسماء من طلب التوثيق بعد القرار أو السحب. تنتهي مهلة المراجعة بعد 30 يوماً وتُنظّف الملفات المنتهية عند استخدام خدمة التوثيق. نحتفظ بالحالة وسجل الإجراءات، وتظهر الشارة للأعضاء على منشوراتك بالصفة التي جرى اعتمادها من دون مشاركة الوثائق. يمكنك سحب الطلب أو إلغاء التوثيق من صفحة توثيق الحساب.','With your consent, names, ID images and business licences are stored in India for private review by the Moyasser owner. Names and images are removed from the verification request after a decision or withdrawal. Pending reviews expire after 30 days and expired files are purged on use of the verification service. Status and action records are retained. After approval, members see the badge on posts in the approved role without documents. Withdraw or remove your badge on the verification page.')],
-      [t('بطاقة التواصل','Contact card'),t('يمكن حفظ هاتف أو بريد مستقل لكل صفة أو حذف البطاقة. لا ننسخ بريد الدخول. لا تظهر بيانات البطاقة في المنشورات. تتطلب المشاركة موافقتك في كل محادثة مقبولة واشتراكاً مدفوعاً سارياً للطرفين ضمن نطاق الطلب. يلغي تعديل البطاقة أو حذفها أي مشاركة سابقة، ولا يمحو ما نسخه المستلم.','Save or delete a private phone or email card for each role. Sign-in email is never copied. Cards are excluded from posts. Sharing requires consent per accepted conversation and active paid plans for both parties covering the request amount. Editing or deleting a card revokes existing shares but cannot erase copies made by recipients.')],
+      [t('بطاقة التواصل','Contact card'),t('يمكن حفظ هاتف أو بريد مستقل لكل صفة أو حذف البطاقة. لا ننسخ بريد الدخول. لا تظهر بيانات البطاقة في المنشورات. تتطلب المشاركة موافقتك في كل محادثة مقبولة واشتراكاً مدفوعاً سارياً للطرفين. يلغي تعديل البطاقة أو حذفها أي مشاركة سابقة، ولا يمحو ما نسخه المستلم. نحفظ تفضيلات البحث عند طلب تنبيهات، ونستخدمها مع اهتماماتك ومنشوراتك المحفوظة للترشيحات. عند فتح المموّل بطاقةً بموافقة صاحبها، نسجّل معرّفي الطرفين وتوقيت الفتح لاحتساب الحد الشهري بتوقيت الإمارات. شارة النخبة توضّح نوع العضوية فقط.','Save or delete a private phone or email card for each role. Sign-in email is never copied. Cards are excluded from posts. Sharing requires consent per accepted conversation and active paid plans for both parties. Editing or deleting a card revokes existing shares but cannot erase copies made by recipients. Saved filters, interests and favourites inform alerts and suggestions. We record member identifiers and opening time when a funder views a shared contact, for monthly counts in UAE time. Elite indicates membership only.')],
       [t('التفضيلات والمشاركة الاختيارية','Preferences and optional sharing'),t('نحفظ المفضلة وملاحظاتك الخاصة وتواريخ المتابعة وتفضيلات المطابقة على حسابك. تبقى الملاحظات خاصة بك في التطبيق. عند مشاركة بطاقة نشاط، يرى المموّلون المعتمدون القطاع والمرحلة ونوع الإثبات المعلن فقط مع ملخص الطلب. يمكنك إيقاف مشاركة البطاقة من الطلب نفسه.','Favourites, private notes, reminders and matching preferences are stored in your account. Only you see your notes in the app. If you share a business card, approved funders see sector, stage and declared evidence type alongside your summary. Stop sharing from the request.')],
       [t('المتابعة والحقوق','Follow-up and data requests'),t('يظهر الحجز والإلغاء في محادثتك مع الإدارة. يُحتسب آخر تقييم للخدمة لكل حساب في المؤشرات الإجمالية. للتصحيح أو طلب حذف البيانات، افتح الدعم والمساعدة واختر موضوع الرسالة. يتولّى الفريق مراجعة الطلب.','Your chat with management shows bookings and cancellations. The latest service rating per account is counted in aggregate metrics. To request correction or deletion, choose the relevant topic in the Help centre for team review.')],
       [t('منشورات الأعضاء','Member posts'),t('بموافقتك يظهر النص الذي تكتبه والمبالغ والمدة والفئة للأعضاء بمعرّف مستعار ثابت. لا تكتب بيانات شخصية أو معلومات سرية. يمكن للإدارة مراجعة الفئة والبلاغات. إغلاق المنشور يوقف ظهوره والتواصل المرتبط به، مع بقاء سجل المحادثة لدى الطرفين. تبقى المرفقات خاصة. يمكنك إظهار شارة تأكيد البريد على طلبك دون كشف عنوانه.','With your consent, members see your text, amount, term and category under a stable alias. Avoid personal or confidential data. Management can review categories and reports. Closing unlists a post and ends related introductions. Participants retain history. Attachments stay private. You can display a verified email badge without sharing the address.')],
@@ -3973,7 +4170,7 @@ window.MoyasserFinance=function({S,D,providers,docNames,t,icon,e,go,render,link,
       [t('التواصل بين الأعضاء','Member introductions'),t('المنشورات من الأعضاء. الفئة تقدير من طالب التمويل، ومراجعتها لا تثبت الأرباح أو الجدارة الائتمانية. التواصل لا ينشئ اتفاقاً. لا تحوّل أموالاً ولا تشارك بيانات مصرفية أو رموز تحقق. شارة «بريد موثّق» تخصّ البريد الإلكتروني فقط. شارة «حساب موثّق» تدل على مراجعة الإدارة للهوية والرخصة للشركات.','Posts are member statements. Categories are applicant estimates. Review does not validate profits or credit. An introduction is not an agreement. Never send funds, bank details or verification codes. The verified email badge applies only to the email address. The verified account badge indicates a manual ID review and, for a company, a trade licence review.')],
       [t('التقييم والتقرير','Assessment and report'),t('يقارن مُيَسِّر معلومات الشركة بشروط التمويل المتاحة في الدليل. يعتمد قرار التمويل وشروطه النهائية على دراسة الجهة المموّلة.','moyasser compares company details with available criteria. Financing decisions and final terms depend on each provider’s review.')],
       [t('التقديم','Submission'),t('قدّم بيانات صحيحة ومستندات تخص شركتك وتملك صلاحية مشاركتها. يبدأ الطلب بمراجعة داخلية، وأي مشاركة خارجية تقتصر على الجهات التي اخترتها ووافقت عليها.','Provide accurate information and documents you can share on behalf of your company. Review starts internally. Any external sharing is limited to the providers you select and authorise.')],
-      [t('الرسوم والعروض','Fees and offers'),t('النشر والمحادثة داخل التطبيق مجانيان خلال الفترة التعريفية. اختيار النطاق لا يُسجّل دفعة ولا يفتح بيانات التواصل. لا يترتّب على الاستفسار أي رسوم. اختيار عرض يسجّل رغبتك في المتابعة، ويتطلب التعاقد إجراءات مستقلة مع الجهة المموّلة.','Posting and in-app chat are free during the introductory period. Choosing a range does not record payment or unlock contact details. Enquiries are free. Choosing an offer indicates interest. A contract requires separate steps with the provider.')]
+      [t('الرسوم والعروض','Fees and offers'),t('النشر والمحادثة داخل التطبيق مجانيان خلال الفترة التعريفية. اختيار الباقة لا يُسجّل دفعة ولا يفتح بيانات التواصل. لا يترتّب على الاستفسار أي رسوم. اختيار عرض يسجّل رغبتك في المتابعة، ويتطلب التعاقد إجراءات مستقلة مع الجهة المموّلة.','Posting and in-app chat are free during the introductory period. Choosing a plan does not record payment or unlock contact details. Enquiries are free. Choosing an offer indicates interest. A contract requires separate steps with the provider.')]
     ];
     return `${title(privacy?t('سياسة الخصوصية','Privacy policy'):t('شروط الاستخدام','Terms of use'))}
       <article class="panel legal">${sections.map(([h,p])=>`<h2>${h}</h2><p>${p}</p>`).join('')}</article>`;

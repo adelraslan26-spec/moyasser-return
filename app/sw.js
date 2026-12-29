@@ -2,7 +2,7 @@
 // A narrow allowlist: no accounts, API responses, downloads, APK, or OAuth pages.
 const scope=self.registration.scope;
 const prefix='moyasser-mobile-'+new URL(scope).pathname+'-';
-const cacheName=prefix+'b2aa82d5d4db9580';
+const cacheName=prefix+'99cfdb63e421a8e8';
 const files=['./','manifest.webmanifest','apple-touch-icon.png','icon-192.png','icon-512.png','maskable.png'];
 const href=file=>new URL(file,scope).href;
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -10,7 +10,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
   const entries=await Promise.all(files.map(async name=>{
     const url=href(name),resp=await fetch(url,{cache:'reload',credentials:'omit',redirect:'error'});
     if(!resp.ok)throw new Error('Missing offline asset');
-    if(name==='./'&&!(await resp.clone().text()).includes('name="moyasser-release" content="b2aa82d5d4db9580"'))throw new Error('Version mismatch');
+    if(name==='./'&&!(await resp.clone().text()).includes('name="moyasser-release" content="99cfdb63e421a8e8"'))throw new Error('Version mismatch');
     return [url,resp];
   }));
   await Promise.all(entries.map(([url,response])=>cache.put(url,response)));
